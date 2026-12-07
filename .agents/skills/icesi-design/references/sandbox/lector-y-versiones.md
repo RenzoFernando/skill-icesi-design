@@ -16,3 +16,7 @@
 | Aceptar como versión final | Identifica número de versión y la final que se sustituirá, si existe. Solicita confirmación explícita. Al concluir, muestra fecha y condición final si están disponibles. |
 
 Usar `is_working` para la versión de trabajo y estado `approved` de la guía personalizada para la final. Mostrar ambos indicadores si corresponden. Usar `parent_guide_id`, `source_comment`, `change_summary` y `affected_targets` cuando existan. Si faltan en una versión antigua, la interfaz conserva la fecha, el estado y sus operaciones permitidas. La titularidad de proyecto es la política provisional de aceptación en el código. Evaluar el rol definitivo antes de presentar permisos de tutor o colaboración.
+
+## Continuidad de lectura
+
+Al abrir una guía por primera vez, presenta la miga, el título y el contexto de versión. Si el enlace incluye una sección, muestra su encabezado completo bajo la cabecera y actualiza el índice. Al volver desde otro destino restaura la posición de lectura si existe y enfoca un punto de contexto que no interrumpa la lectura. Comprueba rutas con y sin ancla, dos versiones del mismo proyecto y el regreso desde el historial. [Desplazamiento](../icesi/desplazamiento.md)

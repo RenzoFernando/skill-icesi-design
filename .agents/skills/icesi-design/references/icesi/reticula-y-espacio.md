@@ -7,3 +7,7 @@
 - **Aprovechar sin estirar.** En anchos muy grandes, medir columnas y densidad con contenido real. Una página de trabajo puede usar todo el ancho disponible mientras el texto del lector conserva su medida. En móvil, anteponer el recorrido, el foco y la continuidad.
 
 La Biblioteca muestra cómo agrupar recursos en tarjetas sobre blanco y usar azul para la cabecera. SandBox aplica ese criterio de agrupación a su propia retícula. [Biblioteca Icesi](https://www.icesi.edu.co/biblioteca/) · [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/)
+
+## Decidir dónde usar el ancho
+
+En un catálogo, ensancha la retícula cuando permite mostrar más recursos con el nombre completo y la acción alineada. En el lector, alinea miga, título y controles con el panel, y mide los párrafos dentro de él. El espacio libre dentro del panel es aceptable si sostiene esa medida. Una barra de acciones fija necesita un destino recurrente y espacio suficiente para que el último contenido y su foco sigan visibles. Compara una pantalla estrecha y una de 1920 px con nombres cortos y largos. [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/) · [Ingeniería de Sistemas](https://www.icesi.edu.co/programas/ingenieria-diseno-y-ciencias-aplicadas/ingenieria-de-sistemas/)

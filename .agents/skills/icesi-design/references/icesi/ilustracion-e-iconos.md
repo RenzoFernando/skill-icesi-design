@@ -14,3 +14,7 @@ El área interactiva es independiente del dibujo. Las acciones principales, dest
 - Obtener activos de marca del banco oficial. Revisar autoría, permiso de reutilización y atribución de imágenes de terceros. El acceso a un recurso audiovisual indica dónde se puede consultar.
 
 [Imagen institucional Icesi](https://www.icesi.edu.co/imagen-institucional/) · [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/) · [Recursos de información y repositorio audiovisual](https://www.icesi.edu.co/biblioteca/recursos-de-informacion/)
+
+## Tarjetas de servicios y recursos
+
+La cuadrícula de Formación e investigación alinea un icono funcional en recuadro, título, descripción y enlace. Si varias tarjetas usan «Ver más», incorpora el nombre del servicio al texto accesible del enlace e incluye el texto visible en ese nombre. Conserva una sola parada de teclado por destino. Para un catálogo ilustrado, prueba en una tarjeta el significado de la ilustración y deja el icono funcional para la acción. Verifica el reflujo con dos títulos de distinta longitud y revisa el contraste del icono y de la acción en ambos temas. [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/)

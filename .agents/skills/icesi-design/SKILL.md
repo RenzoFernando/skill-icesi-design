@@ -26,6 +26,7 @@ Usa el manual vigente de Icesi para los activos y usos de marca. Aplica las deci
 | Encuadre, fotografías de comunidad y composición editorial | [Fotografía y composición](references/icesi/fotografia-editorial.md) |
 | Usar el ancho disponible y ordenar espacios en blanco | [Retícula y espacio](references/icesi/reticula-y-espacio.md) |
 | Barra, miga de pan, índice o submenú | [Navegación](references/icesi/navegacion.md) |
+| Scroll, barra verde y cabeceras persistentes | [Desplazamiento](references/icesi/desplazamiento.md) |
 | Botones, formularios, estados, mensajes y jerarquía | [Componentes y estados](references/icesi/componentes-y-estados.md) |
 | Transiciones, retardos de puntero y movimiento reducido | [Movimiento](references/icesi/movimiento.md) |
 | Teclado, tacto, foco, tamaño de controles y contraste | [Accesibilidad](references/icesi/accesibilidad.md) |

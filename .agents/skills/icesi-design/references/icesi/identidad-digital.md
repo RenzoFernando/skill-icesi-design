@@ -31,3 +31,9 @@ Referencias primarias. [Imagen institucional](https://www.icesi.edu.co/imagen-in
 ## Método
 
 Se recorrieron 12 páginas públicas en el navegador. Se observó apertura del menú en escritorio y móvil, desplazamiento por página, controles del catálogo, búsqueda de la Biblioteca y el portal estudiantil en oscuro en una ventana ya autenticada.
+
+## Detalles confirmados al volver a las referencias
+
+- **Barra verde.** En Inicio, Programas, Pregrados, La Universidad, Bienestar y Actualidad, el estilo calculado en Chrome mostró pulgar verde Icesi #4CB979, pista #ECF4FF y 10 px de ancho vertical. El documento HTML se desplazaba con la rueda. El sitio configura su apariencia con CSS. En las dos páginas de Biblioteca revisadas, el desplazamiento principal conserva la apariencia del navegador. Consulta el [patrón de desplazamiento](desplazamiento.md). [Inicio institucional](https://www.icesi.edu.co/) · [Biblioteca](https://www.icesi.edu.co/biblioteca/)
+- **Menú abierto.** En el sitio público, las etiquetas amarillas y los divisores organizan los grupos. Una captura móvil muestra que un acceso de nombre largo se corta en el borde. Deja que el nombre ocupe dos líneas y pon los destinos frecuentes al principio para que se encuentren desde la primera pantalla. [Inicio institucional](https://www.icesi.edu.co/)
+- **Tarjetas de servicios.** Formación e investigación repite la posición del icono y de la acción, y deja espacio para una frase descriptiva. Aplica esa alineación al catálogo, con enlaces que identifiquen el recurso incluso fuera de la tarjeta. [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/)

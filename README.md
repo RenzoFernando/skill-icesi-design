@@ -6,13 +6,14 @@ Skill de diseño para interfaces web vinculadas a la Universidad Icesi. SandBox 
 - [Reglas compartidas de Icesi](.agents/skills/icesi-design/references/icesi/)
 - [Identidad digital observada](.agents/skills/icesi-design/references/icesi/identidad-digital.md)
 - [Perfil de SandBox](.agents/skills/icesi-design/references/sandbox/)
-- [Prototipo SandBox](examples/sandbox/index.html)
+- [Prototipo SandBox en GitHub Pages](https://renzofernando.github.io/skill-icesi-design/)
+- [Archivo index.html](index.html)
 
 ## Uso
 
 Abre el repositorio en Codex y pide una tarea de diseño, implementación o revisión. Puedes invocar la skill con `$icesi-design`. Para usarla desde otros proyectos, coloca la carpeta `.agents/skills/icesi-design` en tu directorio personal `.agents/skills`. [Ubicaciones de skills en Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
-Abre `examples/sandbox/index.html` desde el clon para recorrer la demostración con datos ficticios. Las referencias de SandBox identifican qué partes son decisiones de producto y cuáles son valores del prototipo.
+Abre `index.html` en la raíz del clon para recorrer la demostración con datos ficticios. Las referencias de SandBox identifican qué partes son decisiones de producto y cuáles son valores del prototipo.
 
 ## Mantenimiento
 

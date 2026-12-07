@@ -16,3 +16,17 @@ Identifica la ruta, pantalla o componente, la acción principal y el alcance que
 Ordena los hallazgos por impacto en la tarea. Para cada uno indica la pantalla o archivo y línea, el estado o los pasos para observarlo, la regla aplicable, el efecto y la corrección. Si alguna comprobación quedó pendiente, identifica cuál y por qué.
 
 **Ejemplo.** En el historial de SandBox, desde «Restaurar versión», abre el diálogo y pulsa Escape. Si el foco vuelve al inicio de la página, la persona pierde el punto desde el que estaba trabajando. Devuelve el foco al botón que abrió el diálogo y repite el recorrido con teclado.
+
+## Revisar una referencia de la skill
+
+Cada regla que cambie el resultado debe indicar de dónde sale, dónde aplica, qué hacer en sus estados relevantes y cómo comprobarla. Conserva las variantes anteriores con su alcance y el motivo del cambio. Para ponderar una revisión, toma una muestra de cada familia aplicable y anota las verificaciones pendientes.
+
+| Familia | Comprobación mínima |
+| --- | --- |
+| Marca e identidad | Identifica versión del manual, variante oficial del activo, fondo y uso del color por función. |
+| Fotografía, ilustración e iconos | Comprueba propósito, procedencia, recorte en dos anchos y cómo se comunica el mismo significado sin imagen. |
+| Retícula, componentes y estados | Comprueba alineación, medida de lectura, una pantalla estrecha y la diferencia entre carga, vacío y error cuando apliquen. |
+| Navegación y desplazamiento | Comprueba destino activo, ancla bajo cabecera, cierre de panel y retorno al punto de lectura. |
+| Movimiento y accesibilidad | Comprueba movimiento reducido, teclado, tacto, foco visible y orden de lectura. |
+| Temas e idioma | Comprueba contraste en ambos temas, cadenas largas, preferencias persistidas e idioma de contenido. |
+| SandBox | Comprueba proyectos, clasificación, lector, cuenta y versión final con los permisos y estados del contrato que correspondan al alcance. |

@@ -16,6 +16,8 @@ El azul y el blanco son colores de marca. Los grises del modo oscuro y los pares
 | `action-hover` / `action-pressed` | `#4646CE` / `#3939B2` | `#5F5EF0` / `#4545CB` | Puntero y presión en acción primaria |
 | `link` | `#4545CB` | `#B4B4FF` | Enlace subrayado o acción de texto |
 | `focus` | `#4545CB` | `#E4EB60` | Contorno visible de foco |
+| `scroll-thumb` / `scroll-track` | `#338756` / `#F0F5F2` | `#4CB979` / `#262626` | Pulgar y pista del documento y del menú superior |
+| Plano del menú superior | `#161616` | `#161616` | Texto `#F5F5F5`, encabezados y foco `#E4EB60` |
 | `selected` / `on-selected` | `#E8E8FF` / `#343499` | `#282828` / `#F5F5F5` | Fondo y texto del destino activo |
 | `selection-marker` | `#343499` | `#E4EB60` | Línea lateral de 3 px |
 | `success-bg` / `success-text` | `#E7F6EE` / `#176344` | `#203028` / `#9BDDB6` | Resultado confirmado |
@@ -31,3 +33,5 @@ Usar texto e icono para distinguir estados. Combinar el tono de cada aviso con e
 - Blanco sobre Azul Icesi da 5,49:1. Blanco sobre el azul de puntero en oscuro da 4,83:1. El botón azul tiene 3,07:1 frente a la superficie oscura de lectura.
 - En la superficie secundaria oscura, el texto auxiliar da 8,28:1, el enlace 7,66:1, el foco 11,48:1 y el contorno funcional 4,00:1.
 - Los pares semánticos indicados en oscuro dan al menos 8,47:1. Recalcula al cambiar un color o al superponer texto sobre una imagen. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+
+El par de desplazamiento da 4,02:1 en claro y 6,14:1 en oscuro. El claro usa una variante más oscura para conservar contraste. En colores forzados se usan los del sistema. [Desplazamiento](../icesi/desplazamiento.md)

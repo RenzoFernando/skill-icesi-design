@@ -21,3 +21,9 @@
 ## Menú editorial y pie de sitio
 
 Usa el menú superior de plano completo cuando el sitio público necesite grupos con muchos destinos. Coloca accesos prioritarios antes que los secundarios en la disposición móvil. Mantén cierre visible, entrada desde la cabecera, desplazamiento interno cuando los enlaces lo requieran y devolución del foco al activador. Agrupa el pie según el contenido real, por ejemplo identidad, contacto, enlaces institucionales y políticas. Comprueba que no lo tapen botones fijos o barras inferiores. [Menú, desplazamiento y pie observados](identidad-digital.md#menú-scroll-y-cierre-de-página)
+
+## Accesos persistentes y menú superior en aplicaciones
+
+Cuando haya dos o tres destinos frecuentes, mantenlos a la vista con icono y etiqueta corta. Usa una señal adicional al color para el estado activo y reserva un menú superior para acciones menos frecuentes o destinos agrupados. Al abrirlo conserva la retícula, la ruta y la posición del contenido. En pantallas estrechas reúne destinos y acciones en el mismo menú, en su orden de uso. Los nombres visibles deben entrar en el nombre accesible.
+
+Abre el menú mediante botón con nombre y estado. Si es modal, conserva el foco dentro mientras está abierto, muestra un cierre siempre alcanzable y permite Escape. Al cerrar, devuelve el foco al activador. Cuando se elige un destino, mueve el foco al nuevo contexto. El [triángulo seguro](#submenús) sigue siendo aplicable a un submenú lateral activado por puntero. [Desplazamiento y posición](desplazamiento.md)
