@@ -1,18 +1,18 @@
-# Skill ICC
+# Skill Icesi Design
 
-Skill de diseño para proyectos web ICC vinculados a Universidad Icesi. SandBox es el primer perfil de producto.
+Skill de diseño para interfaces web vinculadas a la Universidad Icesi. SandBox es el primer perfil de producto. Las guías institucionales de marca se consultan en su fuente oficial.
 
-- [Entrada de la skill](.agents/skills/icc-diseno/SKILL.md)
-- [Reglas compartidas de ICC](.agents/skills/icc-diseno/references/icc/)
-- [Perfil de SandBox](.agents/skills/icc-diseno/references/sandbox/)
+- [Entrada de la skill](.agents/skills/icesi-design/SKILL.md)
+- [Reglas compartidas de Icesi](.agents/skills/icesi-design/references/icesi/)
+- [Perfil de SandBox](.agents/skills/icesi-design/references/sandbox/)
 - [Prototipo SandBox](examples/sandbox/index.html)
 
 ## Uso
 
-En Codex, abre este repositorio y pide una tarea de interfaz de ICC o SandBox. Puedes invocar la skill con `$icc-diseno`. Para usarla desde otros proyectos, instala la carpeta `.agents/skills/icc-diseno` en tu directorio personal `.agents/skills`.
+Abre el repositorio en Codex y pide una tarea de diseño, implementación o revisión. Puedes invocar la skill con `$icesi-design`. Para usarla desde otros proyectos, coloca la carpeta `.agents/skills/icesi-design` en tu directorio personal `.agents/skills`. [Ubicaciones de skills en Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
 
-Para explorar el prototipo, abre `examples/sandbox/index.html` desde el clon local. El HTML contiene los activos de la demostración y trabaja con datos ficticios. La barra lateral espera brevemente al entrar y al salir, y el modo claro usa un lienzo blanco.
+Abre `examples/sandbox/index.html` desde el clon para recorrer la demostración con datos ficticios. Las referencias de SandBox identifican qué partes son decisiones de producto y cuáles son valores del prototipo.
 
 ## Mantenimiento
 
-Las reglas reutilizables se editan en `references/icc/`. Las decisiones de SandBox, sus pruebas y el contrato técnico de referencia se editan en `references/sandbox/`. Los recursos institucionales se consultan en su fuente oficial. [Imagen institucional de Icesi](https://www.icesi.edu.co/imagen-institucional/)
+Edita una regla compartida en `references/icesi/` y una decisión de SandBox en `references/sandbox/`. Tras cambiar rutas o agregar una referencia, ejecuta `python scripts/check_links.py` desde la raíz. Usa los [casos de evaluación](evals/casos.md) para comprobar la selección de la skill y la calidad de las entregas. Consulta los [ejemplos en los que se basa la estructura](evals/referencias.md).

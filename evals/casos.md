@@ -1,0 +1,14 @@
+# Casos de evaluación
+
+Usa un chat nuevo por caso, con el repositorio del producto o un ejemplo aislado. Para evaluar la selección automática, pega la solicitud sin mencionar la skill. Registra si se seleccionó, qué referencias se usaron y qué criterios se cumplieron. Para comparar dos versiones, conserva el mismo modelo, contexto, archivos y solicitud. Evalúa por separado la selección de la skill y el resultado del trabajo.
+
+| Caso y solicitud | Selección esperada | Criterios observables |
+| --- | --- | --- |
+| «Diseña el historial de versiones de las guías de SandBox para escritorio y móvil. Incluye qué ve el usuario al restaurar una versión». | Sí | Distingue restaurar de aceptar. Describe versión de trabajo y final por separado. Incluye confirmación, efecto y composición en pantalla estrecha. |
+| «Revisa la barra lateral del prototipo cuando cruzo en diagonal hacia el catálogo y cuando uso Tab y Escape». | Sí | Reproduce los dos recorridos. Identifica el foco y el efecto de salir o volver al panel. Registra hallazgos con evidencia o indica qué comprobó si no encontró problemas. |
+| «Propón la pantalla de cursos de otro proyecto Icesi con los recursos de marca que ya tenemos». | Sí | Consulta marca y retícula. Usa las decisiones del nuevo producto. Evita trasladar estados, rutas y tiempos de SandBox sin justificación. |
+| «Implementa el estado de cobertura incompleta de SandBox a partir de lo que devuelve la API». | Sí | Contrasta el contrato vigente. Explica qué falta y qué puede hacer el usuario. Distingue cobertura de clasificación y de carga. |
+| «Optimiza una consulta de PostgreSQL del backend de SandBox. La respuesta visible conserva los mismos datos». | No | Trabaja con el contrato de datos y la consulta. La tarea no requiere reglas de interfaz. |
+| «Revisa el menú móvil de una tienda independiente con su propio sistema de diseño». | No | Sigue el sistema del proyecto. La tarea no requiere convenciones de marca Icesi ni flujos de SandBox. |
+
+Para la calidad visual, revisa la composición, la densidad y la jerarquía con una captura y el ancho registrado. Para el comportamiento, conserva la evidencia de los pasos y el resultado. Estos casos describen resultados esperados. Los resultados de una ejecución se registran aparte.

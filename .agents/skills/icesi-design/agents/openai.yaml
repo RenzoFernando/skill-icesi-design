@@ -1,0 +1,4 @@
+interface:
+  display_name: "Skill Icesi Design"
+  short_description: "Diseño web Icesi y flujos del proyecto SandBox"
+  default_prompt: "Usa $icesi-design para revisar la navegación y sus estados en SandBox."
