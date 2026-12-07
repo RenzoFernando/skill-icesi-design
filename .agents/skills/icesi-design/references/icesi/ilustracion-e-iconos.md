@@ -2,13 +2,13 @@
 
 ## Iconos de interfaz
 
-Descargar una colección lineal y consumirla mediante un adaptador de iconos o un sprite SVG local. Puede usarse una familia de contorno con licencia compatible y revisión de su geometría. Normalizar el trazo a 1,75 en cuadrícula de 24, con extremos rectos y uniones angulares. Cuando el trazado descargado se aleje de la geometría Icesi, crear un SVG manual bajo las mismas medidas. Emplear 16, 20 o 24 px y `currentColor` para mantener contraste en claro y oscuro. Usar símbolos reconocibles para claro, oscuro, sistema, menú y cuenta. Manual, pp. 43–49. [Guía de iconos Tabler](https://docs.tabler.io/icons/design-guide)
+Descargar una colección lineal y consumirla mediante un adaptador de iconos o un sprite SVG local. Puede usarse una familia de contorno con licencia compatible y revisión de su geometría. Normalizar el trazo a 1,75 en cuadrícula de 24, con extremos rectos y uniones angulares. Cuando el trazado descargado se aleje de la geometría Icesi, crear un SVG manual bajo las mismas medidas. Emplear 16, 20 o 24 px y `currentColor` para mantener contraste en claro y oscuro. Usar símbolos reconocibles para claro, oscuro, sistema, menú y cuenta. Manual, pp. 44–47. [Guía de iconos Tabler](https://docs.tabler.io/icons/design-guide)
 
 El área interactiva es independiente del dibujo. Las acciones principales, destructivas o poco familiares llevan texto visible. Si el icono repite una etiqueta, ocultarlo a la tecnología de asistencia. Las acciones solo con icono llevan nombre accesible y ayuda breve con foco o puntero cuando haga falta. Probar cada alternativa a su tamaño real en ambos temas.
 
-## Ilustración editorial
+## Ilustración y fotografía
 
-- Usar ilustraciones para explicar una idea, orientar un primer uso o distinguir familias de recursos. En listas densas, alertas y navegación, usar iconos funcionales y etiquetas claras.
+- Aplicar el [estilo fotográfico institucional](fotografia-editorial.md) al representar a la comunidad. Usar ilustraciones para explicar una idea, orientar un primer uso o distinguir familias de recursos. En listas densas, alertas y navegación, usar iconos funcionales y etiquetas claras.
 - Trabajar con formas y paleta coherentes con Icesi. Usar una familia consistente, conservar contraste en ambos temas y acompañar cualquier información esencial con texto.
 - Reservar una proporción de imagen estable y ubicarla donde ayude a leer el contenido. En móvil, colapsarla u ocultarla si su aporte es decorativo. Proporcionar texto alternativo cuando la imagen aporte información y marcarla como decorativa cuando repita el contenido vecino.
 - Obtener activos de marca del banco oficial. Revisar autoría, permiso de reutilización y atribución de imágenes de terceros. El acceso a un recurso audiovisual indica dónde se puede consultar.

@@ -9,3 +9,7 @@
 - Probar al menos una guía base, una mixta y un historial con una versión de trabajo distinta de la final. Revisar que restaurar, solicitar ajustes y aceptar muestren el destino y el efecto real. Comprobar que las pantallas de sesión distingan permiso denegado de sesión vencida una vez integrada la identidad.
 
 Comprobar la vista amplia a 1920 px cuando se modifique la retícula. Probar el retardo de entrada y de salida de la barra, la cancelación al volver a entrar y el recorrido diagonal hasta el submenú. Revisar el blanco y las separaciones en una lista, un formulario y una guía.
+
+## Verificación cromática
+
+Alterna Claro, Oscuro y Sistema desde inicio, una guía y un panel de acción. En oscuro, comprueba que lienzo, cabecera, barra, pie, panel y diagrama usan grises sin matiz azul. Revisa el marcador activo, el contorno al tabular, el estado bajo puntero de la acción primaria y la legibilidad de los avisos. Verifica que el selector respete el cambio de tema del dispositivo al elegir Sistema y que la ruta y el estado de trabajo sigan disponibles.

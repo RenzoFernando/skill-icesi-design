@@ -1,27 +1,33 @@
 # Tokens de interfaz de SandBox
 
-El encabezado institucional conserva un área azul y blanca compatible con el archivo del logo. Los tokens de acción son independientes del color de ese activo.
+El azul y el blanco son colores de marca. Los grises del modo oscuro y los pares semánticos son decisiones de SandBox informadas por el [portal y la web Icesi](../icesi/identidad-digital.md). El archivo de logotipo en blanco se sitúa sobre Azul Icesi en ambos temas.
 
 | Token | Claro | Oscuro | Aplicación |
 | --- | --- | --- | --- |
-| `canvas` | `#FFFFFF` | `#11111C` | Fondo general |
-| `surface` | `#FFFFFF` | `#191927` | Paneles, formularios y lector |
-| `surface-subtle` | `#EEEEF8` | `#232336` | Código, franjas y agrupaciones |
-| `text` | `#181829` | `#F4F4FA` | Texto principal |
-| `text-muted` | `#53546C` | `#B7B8CD` | Metadatos y texto de apoyo |
-| `border` | `#DADAE7` | `#36364C` | Separador visual sin significado propio |
-| `control-border` | `#818198` | `#818199` | Contorno visible de campo y control |
-| `action` | `#5454E9` | `#A6A7FF` | Acción primaria |
-| `action-hover` | `#4646CE` | `#BBBBFF` | Acción primaria bajo puntero |
-| `action-pressed` | `#3939B2` | `#9294FB` | Acción primaria presionada |
-| `on-action` | `#FFFFFF` | `#14142A` | Texto e icono de la acción primaria |
-| `link` y `focus` | `#4545CB` | `#B0B1FF` | Enlace y contorno de foco sobre superficies |
-| `selected` / `on-selected` | `#E8E8FF` / `#343499` | `#2A2A51` / `#D9D9FF` | Ítem actual, con marcador lateral y semántica de selección |
-| `success-bg` / `success-text` | `#E7F6EE` / `#176344` | `#1B3329` / `#A5E4BF` | Resultado confirmado |
-| `warning-bg` / `warning-text` | `#F8F9CF` / `#494E13` | `#33351E` / `#EEF29D` | Atención o información pendiente |
-| `error-bg` / `error-text` | `#FCEEE8` / `#8C351F` | `#422A25` / `#FFBDAB` | Error o acción destructiva |
-| `info-bg` / `info-text` | `#ECECFF` / `#37379D` | `#29294C` / `#CECFFF` | Información y trabajos en curso |
+| `canvas` | `#FFFFFF` | `#121212` | Fondo general |
+| `chrome` | `#FFFFFF` | `#161616` | Cabecera, barra y pie |
+| `surface` | `#FFFFFF` | `#1D1D1D` | Paneles, formularios, menús y lector |
+| `surface-subtle` | `#EEEEF8` | `#282828` | Código, franjas y agrupaciones |
+| `text` | `#181829` | `#F5F5F5` | Texto principal |
+| `text-muted` | `#53546C` | `#C2C2C2` | Metadatos y texto de apoyo |
+| `border` | `#DADAE7` | `#3A3A3A` | Separador visual |
+| `control-border` | `#818198` | `#858585` | Contorno funcional |
+| `action` / `on-action` | `#5454E9` / `#FFFFFF` | `#5454E9` / `#FFFFFF` | Acción primaria y su texto |
+| `action-hover` / `action-pressed` | `#4646CE` / `#3939B2` | `#5F5EF0` / `#4545CB` | Puntero y presión en acción primaria |
+| `link` | `#4545CB` | `#B4B4FF` | Enlace subrayado o acción de texto |
+| `focus` | `#4545CB` | `#E4EB60` | Contorno visible de foco |
+| `selected` / `on-selected` | `#E8E8FF` / `#343499` | `#282828` / `#F5F5F5` | Fondo y texto del destino activo |
+| `selection-marker` | `#343499` | `#E4EB60` | Línea lateral de 3 px |
+| `success-bg` / `success-text` | `#E7F6EE` / `#176344` | `#203028` / `#9BDDB6` | Resultado confirmado |
+| `warning-bg` / `warning-text` | `#F8F9CF` / `#494E13` | `#32331D` / `#E4EB60` | Atención o información pendiente |
+| `error-bg` / `error-text` | `#FCEEE8` / `#8C351F` | `#382623` / `#FFB69F` | Error o acción destructiva |
+| `info-bg` / `info-text` | `#ECECFF` / `#37379D` | `#282828` / `#D6D6D6` | Información y trabajo en curso |
+| `diagram-bg` / `diagram-border` | `#30309A` / `#C3C3FF` | `#202020` / `#696969` | Bloque gráfico de la portada del prototipo |
 
-Usar texto e indicador con forma reconocible para estados. Para iconos funcionales fuera de controles, preferir negro o Azul Icesi en claro y blanco en oscuro. Para navegación, usar fondo `selected`, texto y línea lateral de 3 px en `on-selected`. Enfrentar texto de estados con su propio fondo. `border` queda reservado para separación decorativa. Usar `control-border` cuando el borde permita identificar un control. Sobre la celda azul, usar contorno blanco y un espacio visible hasta el borde del control.
+Usar texto e icono para distinguir estados. Combinar el tono de cada aviso con el fondo de su mismo par. Usar el separador tenue para agrupar contenido y el contorno funcional cuando el borde permita reconocer un control. Sobre la celda de marca azul, usar un contorno blanco con separación visible.
 
-Contrastes sRGB calculados para esta propuesta. Blanco sobre azul principal, 5,49:1. El mínimo de texto secundario sobre las tres superficies base es 6,39:1 en claro y 7,88:1 en oscuro. El borde funcional llega como mínimo a 3,30:1 en claro y 4,05:1 en oscuro. Las combinaciones de fondo y texto de estados alcanzan al menos 6,48:1 en claro y 8,25:1 en oscuro. Comprobar de nuevo al combinar los colores con capturas, código resaltado u otras superficies. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
+## Contraste comprobado
+
+- Blanco sobre Azul Icesi da 5,49:1. Blanco sobre el azul de puntero en oscuro da 4,83:1. El botón azul tiene 3,07:1 frente a la superficie oscura de lectura.
+- En la superficie secundaria oscura, el texto auxiliar da 8,28:1, el enlace 7,66:1, el foco 11,48:1 y el contorno funcional 4,00:1.
+- Los pares semánticos indicados en oscuro dan al menos 8,47:1. Recalcula al cambiar un color o al superponer texto sobre una imagen. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)

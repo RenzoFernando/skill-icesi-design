@@ -17,3 +17,7 @@
 ## Submenús
 
 - **Triángulo seguro.** En submenús laterales activados con puntero preciso, formar un corredor invisible desde el punto donde el puntero sale del disparador hasta las dos esquinas del borde cercano del submenú. Mantener abierto al avanzar en diagonal dentro del corredor. Liberarlo al invertir la dirección, salir del área útil o quedar inmóvil en el hueco. Ajustar el corredor al lado donde se abre el submenú. Mantener la navegación directa con clic y el cierre exterior. En teclado y tacto, usar activación explícita, estado expandido, salida con Escape y retorno de foco. [Google Chrome, submenús y triángulo seguro](https://github.com/GoogleChrome/modern-web-guidance/blob/main/skills/modern-web-guidance/guides/ui-components/menu.md) · [W3C, menús desplegables](https://www.w3.org/WAI/tutorials/menus/flyout/)
+
+## Menú editorial y pie de sitio
+
+Usa el menú superior de plano completo cuando el sitio público necesite grupos con muchos destinos. Coloca accesos prioritarios antes que los secundarios en la disposición móvil. Mantén cierre visible, entrada desde la cabecera, desplazamiento interno cuando los enlaces lo requieran y devolución del foco al activador. Agrupa el pie según el contenido real, por ejemplo identidad, contacto, enlaces institucionales y políticas. Comprueba que no lo tapen botones fijos o barras inferiores. [Menú, desplazamiento y pie observados](identidad-digital.md#menú-scroll-y-cierre-de-página)

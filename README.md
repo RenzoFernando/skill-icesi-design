@@ -4,6 +4,7 @@ Skill de diseño para interfaces web vinculadas a la Universidad Icesi. SandBox 
 
 - [Entrada de la skill](.agents/skills/icesi-design/SKILL.md)
 - [Reglas compartidas de Icesi](.agents/skills/icesi-design/references/icesi/)
+- [Identidad digital observada](.agents/skills/icesi-design/references/icesi/identidad-digital.md)
 - [Perfil de SandBox](.agents/skills/icesi-design/references/sandbox/)
 - [Prototipo SandBox](examples/sandbox/index.html)
 

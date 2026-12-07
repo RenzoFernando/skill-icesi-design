@@ -22,6 +22,8 @@ Usa el manual vigente de Icesi para los activos y usos de marca. Aplica las deci
 | Tarea | Consulta |
 | --- | --- |
 | Logotipo, colores y tipografía | [Marca](references/icesi/marca.md) |
+| Evaluar una página frente al manual, la web y el Portal de Estudiantes | [Identidad digital](references/icesi/identidad-digital.md) |
+| Encuadre, fotografías de comunidad y composición editorial | [Fotografía y composición](references/icesi/fotografia-editorial.md) |
 | Usar el ancho disponible y ordenar espacios en blanco | [Retícula y espacio](references/icesi/reticula-y-espacio.md) |
 | Barra, miga de pan, índice o submenú | [Navegación](references/icesi/navegacion.md) |
 | Botones, formularios, estados, mensajes y jerarquía | [Componentes y estados](references/icesi/componentes-y-estados.md) |

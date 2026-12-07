@@ -7,3 +7,11 @@ Aplicar y conservar el tema elegido en el dispositivo al seleccionar la opción.
 Mostrar «Español» y «English», con opción de cambio también antes de iniciar sesión. El perfil de SandBox usa español de Colombia (`es-CO`) como idioma predeterminado y `en` para interfaz inglesa. Cambiar `lang` del documento y usar formatos de fecha y números según la configuración regional. Traducir botones, navegación, validaciones, errores, opciones, etiquetas accesibles y estados. Usar catálogos de mensajes con pluralización y espacio para texto expandido. Traducir códigos de estado a microtexto estable. Si la API devuelve texto libre en otro idioma, usar un estado localizado y rotular el detalle original cuando aporte contexto.
 
 La preferencia de interfaz y el idioma del proyecto o de la guía son independientes. Usar metadatos de idioma para rotular contenido académico, aplicar `lang` al fragmento cuando se conozca y mantener la fuente original, preguntas generadas y aportes del usuario en su idioma. Cualquier traducción editorial o generada de una guía necesita un flujo propio. Cambiar el idioma de interfaz conserva ruta, formulario y versión abierta.
+
+## Superficies y color en oscuro
+
+El Portal de Estudiantes muestra tarjetas carbón y una barra oscura. Los elementos azules pertenecen a zonas de firma o de acción y el amarillo ayuda a señalar selección. Para un producto de trabajo, define capas de lienzo, superficie, superficie secundaria y navegación con grises casi negros de matiz neutro. Distingue esas capas mediante tono, líneas y espacio. Mantén el logo blanco dentro de su área azul prevista en el manual.
+
+Asigna tokens distintos a enlaces, foco, selección y acciones. Los enlaces necesitan contraste en la superficie real y una señal adicional como el subrayado. El foco conserva su contorno en menús, tablas, campos y lector. Los filtros, tarjetas, diagramas, diálogos, estados y pie también responden al tema. Evalúa cuál es el contraste mínimo de cada combinación en pantalla antes de darla por aprobada.
+
+Evita teñir toda una interfaz de trabajo para representar la marca. En el sitio público, una banda editorial puede usar un color de la paleta a gran escala cuando sostiene la composición. Consulta las [observaciones de ambos sitios](identidad-digital.md) y los tokens del producto correspondiente.

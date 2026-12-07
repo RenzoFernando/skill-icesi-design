@@ -46,3 +46,7 @@ Usar escala de separación 4, 8, 12, 16, 24, 32, 48 y 64 px. Usar bordes de 1 px
 Como valores del prototipo v0.4, abrir al pasar el puntero después de 120 ms, esperar 280 ms al salir y animar el ancho en 220 ms. Volver a entrar cancela el cierre pendiente. El botón responde de inmediato y la preferencia de movimiento reducido suprime la animación. Evaluar estos valores en el uso real antes de trasladarlos a otro producto.
 
 El modo claro v0.4 usa lienzo blanco. Los límites de paneles, el espaciado y un acento institucional indican agrupaciones. Las vistas de trabajo siguen siendo fluidas y el lector conserva su ancho de línea. La ilustración del prototipo es un ejemplo. Los recursos ilustrados futuros se rigen por la [guía de ilustración](../icesi/ilustracion-e-iconos.md).
+
+## Oscuro en el prototipo v0.5
+
+El lienzo y la interfaz de trabajo usan grises de carbón. Azul Icesi identifica la celda del logotipo y las acciones principales. El amarillo marca el destino activo y el foco. El diagrama destacado cambia a una superficie gris neutral y conserva su señal amarilla. Esta adaptación traslada el criterio del Portal de Estudiantes a la navegación propia de SandBox. [Tokens](tokens.md)
