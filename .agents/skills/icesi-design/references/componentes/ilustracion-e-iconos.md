@@ -18,3 +18,7 @@ El área interactiva es independiente del dibujo. Las acciones principales, dest
 ## Tarjetas de servicios y recursos
 
 La cuadrícula de Formación e investigación alinea un icono funcional en recuadro, título, descripción y enlace. Si varias tarjetas usan «Ver más», incorpora el nombre del servicio al texto accesible del enlace e incluye el texto visible en ese nombre. Conserva una sola parada de teclado por destino. Para un catálogo ilustrado, prueba en una tarjeta el significado de la ilustración y deja el icono funcional para la acción. Verifica el reflujo con dos títulos de distinta longitud y revisa el contraste del icono y de la acción en ambos temas. [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/)
+
+## Geometría funcional
+
+La regla institucional de los iconos funcionales es trazo de grosor uniforme, esquinas angulares y terminaciones rectas. Al adaptar una biblioteca verifica stroke-linecap y stroke-linejoin y utiliza una variante lineal. Los círculos y arcos reconocibles como una lupa o un reloj conservan la forma que comunica su función. Mantén el contenedor y los extremos del trazo rectos. El símbolo institucional y las ilustraciones se rigen por sus recursos y guías de marca. [Manual de marca 2026, pp. 44–47](https://www.icesi.edu.co/wp-content/uploads/2026/05/Manual-de-marca-2026-2.pdf)

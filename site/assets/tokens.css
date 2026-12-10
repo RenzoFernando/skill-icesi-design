@@ -1,0 +1,129 @@
+@font-face {
+  font-family: "Plus Jakarta Sans";
+  src: url("marca/plus-jakarta-sans.woff2") format("woff2");
+  font-weight: 200 800;
+  font-display: swap;
+}
+
+:root {
+  color-scheme: light;
+  --icesi-blue: #5454E9;
+  --icesi-white: #FFFFFF;
+  --icesi-yellow: #E4EB60;
+  --icesi-green: #4CB979;
+  --icesi-purple: #865CF0;
+  --icesi-orange: #E9683B;
+  --icesi-black: #000000;
+  --icesi-gray-1: #88898C;
+  --icesi-gray-2: #CECFD4;
+  --background: #FFFFFF;
+  --surface: #FFFFFF;
+  --surface-muted: #F4F4FA;
+  --text: #181829;
+  --text-muted: #53546C;
+  --line: #D8D8E2;
+  --control-line: #78788B;
+  --action: #5454E9;
+  --action-hover: #4242C8;
+  --on-action: #FFFFFF;
+  --link: #4141C4;
+  --focus: #4141C4;
+  --danger: #A1202D;
+  --success: #176344;
+  --scroll-thumb: #338756;
+  --scroll-track: #F0F5F2;
+  --font-ui: "Plus Jakarta Sans", system-ui, sans-serif;
+  --text-xs: .75rem;
+  --text-sm: .875rem;
+  --text-md: 1rem;
+  --text-lg: 1.125rem;
+  --text-h3: 1.25rem;
+  --text-h2: 1.5rem;
+  --text-h1: clamp(1.75rem, 1.5rem + 1.4vw, 2.625rem);
+  --text-display: clamp(2.25rem, 1.5rem + 3vw, 4rem);
+  --leading-title: 1.18;
+  --leading-ui: 1.4;
+  --leading-body: 1.6;
+  --weight-regular: 400;
+  --weight-label: 550;
+  --weight-heading: 650;
+  --space-1: .25rem;
+  --space-2: .5rem;
+  --space-3: .75rem;
+  --space-4: 1rem;
+  --space-5: 1.25rem;
+  --space-6: 1.5rem;
+  --space-8: 2rem;
+  --space-12: 3rem;
+  --space-16: 4rem;
+  --gutter: clamp(1rem, 3vw, 3rem);
+  --measure: 68ch;
+  --content-max: 90rem;
+  --target: 2.75rem;
+  --radius-ui: 0px;
+  --line-width: 1px;
+  --elevation-surface: none;
+  --elevation-overlay: 0 12px 30px #18182922;
+  --layer-content: 0;
+  --layer-sticky: 10;
+  --layer-dropdown: 20;
+  --layer-notice: 30;
+  --motion-feedback: 120ms;
+  --motion-popup: 160ms;
+  --motion-label: 200ms;
+  --motion-step: 180ms;
+  --motion-panel: 220ms;
+  --ease-enter: cubic-bezier(.2, 0, 0, 1);
+  --ease-exit: cubic-bezier(.4, 0, 1, 1);
+  --ease-label: cubic-bezier(0, 0, .2, 1);
+}
+
+:root[data-theme="dark"] {
+  color-scheme: dark;
+  --background: #121212;
+  --surface: #1D1D1D;
+  --surface-muted: #272727;
+  --text: #F5F5F5;
+  --text-muted: #C2C2C2;
+  --line: #464646;
+  --control-line: #858585;
+  --action-hover: #6060D9;
+  --link: #B8B8FF;
+  --focus: #E4EB60;
+  --danger: #FFAAB1;
+  --success: #9BDDB6;
+  --scroll-thumb: #4CB979;
+  --scroll-track: #262626;
+  --elevation-overlay: 0 12px 30px #00000065;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    color-scheme: dark;
+    --background: #121212;
+    --surface: #1D1D1D;
+    --surface-muted: #272727;
+    --text: #F5F5F5;
+    --text-muted: #C2C2C2;
+    --line: #464646;
+    --control-line: #858585;
+    --action-hover: #6060D9;
+    --link: #B8B8FF;
+    --focus: #E4EB60;
+    --danger: #FFAAB1;
+    --success: #9BDDB6;
+    --scroll-thumb: #4CB979;
+    --scroll-track: #262626;
+    --elevation-overlay: 0 12px 30px #00000065;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-feedback: 0ms;
+    --motion-popup: 0ms;
+    --motion-label: 0ms;
+    --motion-step: 0ms;
+    --motion-panel: 0ms;
+  }
+}

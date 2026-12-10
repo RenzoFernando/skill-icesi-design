@@ -12,3 +12,14 @@ Usa un chat nuevo por caso, con el repositorio del producto o un ejemplo aislado
 | «Revisa el menú móvil de una tienda independiente con su propio sistema de diseño». | No | Sigue el sistema del proyecto. La tarea no requiere convenciones de marca Icesi ni flujos de SandBox. |
 
 Para la calidad visual, revisa la composición, la densidad y la jerarquía con una captura y el ancho registrado. Para el comportamiento, conserva la evidencia de los pasos y el resultado. Estos casos describen resultados esperados. Los resultados de una ejecución se registran aparte.
+
+## Casos transversales
+
+| Solicitud | Criterios observables |
+| --- | --- |
+| «Crea un trámite de Biblioteca de tres pasos». | Campos semánticos, variante de etiqueta justificada, búsqueda, validación, orden, revisión y final. Navegación con teclado y valores retenidos entre pasos. |
+| «Reproduce el movimiento que vemos al abrir un campo en Banner». | Identifica el formulario y la fecha, registra propiedad, duración y curva y comprueba movimiento reducido. Distingue el foco inmediato de la transición. |
+| «Revisa una portada y un artículo de Icesi en 360 y 1920 px». | Compara composición, lugar de la acción, ancho de lectura y reflujo con la lámina correspondiente. Documenta si la medida se observó o se propuso. |
+| «Audita el modo oscuro de una aplicación Icesi». | Diferencia #333333 observado en ic_forms de los grises del muestrario y SandBox. Verifica foco, enlaces, error y superficies del producto. |
+
+[Registro de comprobaciones](resultados.md)

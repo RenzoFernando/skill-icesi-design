@@ -11,3 +11,7 @@ La Biblioteca muestra cómo agrupar recursos en tarjetas sobre blanco y usar azu
 ## Decidir dónde usar el ancho
 
 En un catálogo, ensancha la retícula cuando permite mostrar más recursos con el nombre completo y la acción alineada. En el lector, alinea miga, título y controles con el panel, y mide los párrafos dentro de él. El espacio libre dentro del panel es aceptable si sostiene esa medida. Una barra de acciones fija necesita un destino recurrente y espacio suficiente para que el último contenido y su foco sigan visibles. Compara una pantalla estrecha y una de 1920 px con nombres cortos y largos. [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/) · [Ingeniería de Sistemas](https://www.icesi.edu.co/programas/ingenieria-diseno-y-ciencias-aplicadas/ingenieria-de-sistemas/)
+
+## Escala compartida de implementación
+
+Usa 4, 8, 12, 16, 20, 24, 32, 48 y 64 px, definidos en rem en [tokens.css](../../assets/tokens.css). Empieza con 4–8 entre icono y texto, 12–16 entre campos, 16–24 en interior de tarjetas y 32–64 entre secciones. El margen exterior del muestrario se adapta de 16 a 48 px. Estos valores son una propuesta, informada por las [mediciones por plantilla](evidencia.md#plantillas-y-referencias-visuales). SandBox conserva su escala propia. [Plantillas](plantillas.md)

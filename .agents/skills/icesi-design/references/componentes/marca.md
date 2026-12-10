@@ -25,3 +25,11 @@ Para obtener los activos y consultar sus condiciones de uso, acudir al banco ofi
 ## Aplicación cromática por función
 
 El azul y el blanco integran la firma de marca. El amarillo admite texto oscuro y ayuda a destacar selecciones o llamadas concretas. Verde, naranja y morado pueden identificar familias de contenido o aportar un acento editorial. Reserva colores semánticos para situaciones reconocibles y acompáñalos con texto o iconos. Valida el contraste de los pares en ambos temas. Los grises de las superficies oscuras pertenecen al sistema de interfaz del producto.
+
+## Archivos para implementación
+
+El sitio de Imagen institucional enlaza el manual de febrero de 2026 y un paquete oficial de logotipos vectoriales. El adjunto fechado marzo de 2025 se consultó como antecedente. La plantilla de PowerPoint aporta ejemplos de composición para presentaciones. Su tema interno de Office incluye valores predeterminados de Calibri y esquema de colores, por lo que no es fuente de tokens web.
+
+- [Logotipo horizontal positivo en color](../../assets/marca/icesi-positivo.svg) y [negativo](../../assets/marca/icesi-negativo.svg), tomados intactos del ZIP oficial enlazado por Icesi. Para firmas verticales, facultades o cobranding, descarga la opción que corresponde desde el banco.
+- [Favicon](../../assets/marca/favicon.png) corresponde a Logo7.png entregado para este muestrario. Conserva el SVG completo para la firma visible.
+- [Fuente variable Plus Jakarta Sans](../../assets/marca/plus-jakarta-sans.woff2) y [licencia OFL](../../assets/marca/OFL.txt). [Imagen institucional, banco y plantilla de presentación](https://www.icesi.edu.co/imagen-institucional/)

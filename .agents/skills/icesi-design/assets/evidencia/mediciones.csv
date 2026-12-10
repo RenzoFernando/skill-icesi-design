@@ -1,0 +1,72 @@
+fecha,plantilla,url,viewport_px,elemento,texto,x_px,y_px,ancho_px,alto_px,familia,tamaño,peso,interlínea
+2026-12-09,portada,https://www.icesi.edu.co/,360,headings,Icesi en el puesto #3,63,195,225,103,"jakarta_extrabold, Arial, cursive",28.7px,400,34.44px
+2026-12-09,portada,https://www.icesi.edu.co/,360,headings,Llega más lejos,15,865,195,32,"jakarta_extrabold, Arial, cursive",26.6px,400,31.92px
+2026-12-09,portada,https://www.icesi.edu.co/,360,paragraphs,en el Ranking Saber Pro 2025,63,320,225,57,"jakarta_regular, Arial, cursive",14px,400,16.8px
+2026-12-09,portada,https://www.icesi.edu.co/,360,paragraphs,"Ene 26, 2027",35,1554,285,17,"jakarta_medium, Arial, cursive",14px,400,16.8px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,360,headings,Prepárate para,15,208,321,72,"jakarta_extrabold, Arial, cursive",29.96px,400,35.952px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,360,headings,Posgrados,15,558,140,32,"jakarta_extrabold, Arial, cursive",26.6px,400,31.92px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,360,paragraphs,construye tu carrera con base en las áreas más demandadas por las empresas,15,767,321,36,jakarta_light,15px,400,18px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,360,paragraphs,"con nuestra oferta de certificaciones, diplomados y cursos",15,1399,321,44,"jakarta_light, Arial, cursive",18.2px,400,21.84px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,360,headings,Formación e investigación,24,163,297,74,"jakarta_regular, Arial, cursive",32px,700,36.8px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,360,headings,Formación y asesoría,53,522,239,29,"jakarta_regular, Arial, cursive",16px,700,19.2px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,360,paragraphs,Talleres y citas personalizadas sobre búsqueda y gestión de información.,53,563,239,46,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,360,paragraphs,Revisión de similitud de textos para asegurar la integridad académica.,53,819,239,46,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,360,headings,Ciencia de Datos Icesi: una maestría que forma líderes de analítica e IA con visión estratégica,35,397,280,87,"jakarta_extrabold, Arial, cursive",18.2px,400,21.84px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,360,paragraphs,Artículo,35,365,280,17,"jakarta_extrabold, Arial, cursive",14px,400,16.8px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,360,paragraphs,Vida Universitaria,35,499,280,17,"jakarta_regular, Arial, cursive",14px,400,16.8px
+2026-12-09,portada,https://www.icesi.edu.co/,768,headings,Icesi en el puesto #3,92,224,574,69,"jakarta_extrabold, Arial, cursive",28.7px,400,34.44px
+2026-12-09,portada,https://www.icesi.edu.co/,768,headings,Llega más lejos,32,890,140,19,"jakarta_extrabold, Arial, cursive",19.04px,400,19.04px
+2026-12-09,portada,https://www.icesi.edu.co/,768,paragraphs,en el Ranking Saber Pro 2025,92,315,574,29,"jakarta_regular, Arial, cursive",14px,400,16.8px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,768,headings,Prepárate para,32,150,695,72,"jakarta_extrabold, Arial, cursive",29.96px,400,35.952px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,768,headings,Posgrados,0,453,140,32,"jakarta_extrabold, Arial, cursive",26.6px,400,31.92px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,768,paragraphs,construye tu carrera con base en las áreas más demandadas por las empresas,0,642,758,20,jakarta_light,17px,400,20.4px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,768,paragraphs,"con nuestra oferta de certificaciones, diplomados y cursos",128,1229,502,22,"jakarta_light, Arial, cursive",18.2px,400,21.84px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,768,headings,Formación e investigación,24,163,705,37,"jakarta_regular, Arial, cursive",32px,700,36.8px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,768,headings,Formación y asesoría,53,436,647,29,"jakarta_regular, Arial, cursive",16px,700,19.2px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,768,paragraphs,Talleres y citas personalizadas sobre búsqueda y gestión de información.,53,478,647,23,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,768,paragraphs,Revisión de similitud de textos para asegurar la integridad académica.,53,710,647,23,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,768,headings,Ciencia de Datos Icesi: una maestría que forma líderes de analítica e IA con visión estratégica,74,427,521,44,"jakarta_extrabold, Arial, cursive",18.2px,400,21.84px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,768,paragraphs,Artículo,74,395,521,17,"jakarta_extrabold, Arial, cursive",14px,400,16.8px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,768,paragraphs,Vida Universitaria,74,485,521,17,"jakarta_regular, Arial, cursive",14px,400,16.8px
+2026-12-09,portada,https://www.icesi.edu.co/,1280,headings,Icesi en el puesto #3,178,277,343,75,"jakarta_extrabold, Arial, cursive",33.88px,400,37.268px
+2026-12-09,portada,https://www.icesi.edu.co/,1280,headings,Llega más lejos,334,1008,602,84,"jakarta_light, Arial, cursive",84px,400,84px
+2026-12-09,portada,https://www.icesi.edu.co/,1280,paragraphs,en el Ranking Saber Pro 2025,178,399,254,53,"jakarta_regular, Arial, cursive",14px,400,19.6px
+2026-12-09,portada,https://www.icesi.edu.co/,1280,paragraphs,Nuestra excelencia es validada a nivel nacional y mundial. Siempre buscamos ser la mejor opción para tu futuro,140,1456,743,20,"jakarta_light, Arial, cursive",14px,400,19.6px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1280,headings,Prepárate para,53,0,1164,442,"jakarta_extrabold, Arial, cursive",56px,400,61.6px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1280,headings,Pregrado en Administración de Empresas,157,1299,288,86,"jakarta_extrabold, Arial, cursive",15.4px,400,23.1px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1280,paragraphs,*con énfasis en Negocios Internacionales,157,1395,288,333,"jakarta_regular, Arial, cursive",14px,400,19.6px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1280,paragraphs,¿Te interesa comprender a fondo los fenómenos socioculturales contemporáneos y contribuir a la construcción de,491,1372,288,137,"jakarta_regular, Arial, cursive",14px,400,19.6px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1280,headings,Formación e investigación,57,163,1152,37,"jakarta_regular, Arial, cursive",32px,700,36.8px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1280,headings,Formación y asesoría,86,412,508,29,"jakarta_regular, Arial, cursive",16px,700,19.2px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1280,paragraphs,Talleres y citas personalizadas sobre búsqueda y gestión de información.,86,453,508,23,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1280,paragraphs,Revisión de similitud de textos para asegurar la integridad académica.,672,453,508,23,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,1280,headings,Ciencia de Datos Icesi: una maestría que forma líderes de analítica e IA con visión estratégica,104,438,460,50,"jakarta_extrabold, Arial, cursive",16.8px,400,25.2px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,1280,paragraphs,Artículo,104,404,460,20,"jakarta_extrabold, Arial, cursive",14px,400,19.6px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,1280,paragraphs,Vida Universitaria,104,504,460,18,"jakarta_regular, Arial, cursive",14px,400,18.2px
+2026-12-09,portada,https://www.icesi.edu.co/,1920,headings,Icesi en el puesto #3,197,301,496,108,"jakarta_extrabold, Arial, cursive",49px,400,53.9px
+2026-12-09,portada,https://www.icesi.edu.co/,1920,headings,Llega más lejos,654,1008,602,84,"jakarta_light, Arial, cursive",84px,400,84px
+2026-12-09,portada,https://www.icesi.edu.co/,1920,paragraphs,en el Ranking Saber Pro 2025,197,456,455,27,"jakarta_regular, Arial, cursive",14px,400,19.6px
+2026-12-09,portada,https://www.icesi.edu.co/,1920,paragraphs,Nuestra excelencia es validada a nivel nacional y mundial. Siempre buscamos ser la mejor opción para tu futuro,159,1517,637,39,"jakarta_light, Arial, cursive",14px,400,19.6px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1920,headings,Prepárate para,80,0,1751,421,"jakarta_extrabold, Arial, cursive",56px,400,61.6px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1920,headings,Pregrado en Administración de Empresas,176,1305,319,63,"jakarta_extrabold, Arial, cursive",15.4px,400,23.1px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1920,paragraphs,*con énfasis en Negocios Internacionales,176,1378,479,235,"jakarta_regular, Arial, cursive",14px,400,19.6px
+2026-12-09,catalogo,https://www.icesi.edu.co/programas/,1920,paragraphs,$17.070.000,176,1672,390,66,"jakarta_extrabold, Arial, cursive",14px,400,21px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1920,headings,Formación e investigación,377,163,1152,37,"jakarta_regular, Arial, cursive",32px,700,36.8px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1920,headings,Formación y asesoría,406,412,508,29,"jakarta_regular, Arial, cursive",16px,700,19.2px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1920,paragraphs,Talleres y citas personalizadas sobre búsqueda y gestión de información.,406,453,508,23,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,biblioteca,https://www.icesi.edu.co/biblioteca/formacion-investigacion/,1920,paragraphs,Revisión de similitud de textos para asegurar la integridad académica.,992,453,508,23,"jakarta_regular, Arial, cursive",14px,400,23.1px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,1920,headings,Ciencia de Datos Icesi: una maestría que forma líderes de analítica e IA con visión estratégica,164,418,716,50,"jakarta_extrabold, Arial, cursive",16.8px,400,25.2px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,1920,paragraphs,Artículo,164,384,716,20,"jakarta_extrabold, Arial, cursive",14px,400,19.6px
+2026-12-09,articulo,https://www.icesi.edu.co/ciencia-de-datos-icesi-una-maestria-que-forma-lideres-de-analitica-e-ia-con-vision-estrategica/,1920,paragraphs,Vida Universitaria,164,484,716,18,"jakarta_regular, Arial, cursive",14px,400,18.2px
+2026-12-09,servicios,https://banner9.icesi.edu.co/ic_forms/,360,lista con scroll,Protección de Datos Ir Acompañamiento a colaboradores Ir Acompañamiento a estudiantes Ir Servicios de Multimed,25,315,310,350,"""Plus Jakarta Sans"", ""sans-serif""",10px,400,15px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,360,etiqueta inicial,Nombres y Apellidos,56,343,137,20,"""Plus Jakarta Sans"", ""sans-serif""",14px,400,20.125px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,360,campo inicial,,42,327,261,43,"""Plus Jakarta Sans"", ""sans-serif""",15px,400,14.375px
+2026-12-09,servicios,https://banner9.icesi.edu.co/ic_forms/,768,lista con scroll,Protección de Datos Ir Acompañamiento a colaboradores Ir Acompañamiento a estudiantes Ir Servicios de Multimed,117,372,534,350,"""Plus Jakarta Sans"", ""sans-serif""",10px,400,15px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,768,etiqueta inicial,Nombres y Apellidos,79,388,136,20,"""Plus Jakarta Sans"", ""sans-serif""",14px,400,20.125px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,768,campo inicial,,65,372,622,43,"""Plus Jakarta Sans"", ""sans-serif""",15px,400,14.375px
+2026-12-09,servicios,https://banner9.icesi.edu.co/ic_forms/,1280,lista con scroll,Protección de Datos Ir Acompañamiento a colaboradores Ir Acompañamiento a estudiantes Ir Servicios de Multimed,638,382,516,280,"""Plus Jakarta Sans"", ""sans-serif""",8px,400,12px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,1280,etiqueta inicial,Nombres y Apellidos,295,377,109,16,"""Plus Jakarta Sans"", ""sans-serif""",11.2px,400,16.1px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,1280,campo inicial,,281,361,462,41,"""Plus Jakarta Sans"", ""sans-serif""",12px,400,11.5px
+2026-12-09,servicios,https://banner9.icesi.edu.co/ic_forms/,1920,lista con scroll,Protección de Datos Ir Acompañamiento a colaboradores Ir Acompañamiento a estudiantes Ir Servicios de Multimed,950,362,789,350,"""Plus Jakarta Sans"", ""sans-serif""",10px,400,15px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,1920,etiqueta inicial,Nombres y Apellidos,572,457,137,20,"""Plus Jakarta Sans"", ""sans-serif""",14px,400,20.125px
+2026-12-09,formulario,https://banner9.icesi.edu.co/ic_forms/form/3,1920,campo inicial,,558,441,535,43,"""Plus Jakarta Sans"", ""sans-serif""",15px,400,14.375px

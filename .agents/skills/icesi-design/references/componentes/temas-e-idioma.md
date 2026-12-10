@@ -15,3 +15,7 @@ El Portal de Estudiantes muestra tarjetas carbón y una barra oscura. Los elemen
 Asigna tokens distintos a enlaces, foco, selección y acciones. Los enlaces necesitan contraste en la superficie real y una señal adicional como el subrayado. El foco conserva su contorno en menús, tablas, campos y lector. Los filtros, tarjetas, diagramas, diálogos, estados y pie también responden al tema. Evalúa cuál es el contraste mínimo de cada combinación en pantalla antes de darla por aprobada.
 
 Evita teñir toda una interfaz de trabajo para representar la marca. En el sitio público, una banda editorial puede usar un color de la paleta a gran escala cuando sostiene la composición. Consulta las [observaciones de ambos sitios](identidad-digital.md) y los tokens del producto correspondiente.
+
+## Alcance de las paletas
+
+El formulario público medido tiene fondo oscuro #333333, cabecera #5454E9 y texto blanco. Banner aportó la observación visual de carbón y negro en el Portal de Estudiantes. El lienzo #121212 y las superficies #1D1D1D y #272727 definen la propuesta del muestrario. SandBox usa su propia tabla. Prueba contraste, colores forzados, estado de error y legibilidad de insignias tras alternar tema. Persiste una preferencia de tema sin asociarla a datos de formulario. [Evidencia del tema](evidencia.md#formularios-públicos) · [Tokens](../../assets/tokens.css)

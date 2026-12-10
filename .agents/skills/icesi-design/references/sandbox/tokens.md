@@ -1,6 +1,6 @@
 # Tokens de interfaz de SandBox
 
-El azul y el blanco son colores de marca. Los grises del modo oscuro y los pares semánticos son decisiones de SandBox informadas por el [portal y la web Icesi](../icesi/identidad-digital.md). El archivo de logotipo en blanco se sitúa sobre Azul Icesi en ambos temas.
+El azul y el blanco son colores de marca. Los grises del modo oscuro y los pares semánticos son decisiones de SandBox informadas por el [portal y la web Icesi](../componentes/identidad-digital.md). El archivo de logotipo en blanco se sitúa sobre Azul Icesi en ambos temas.
 
 | Token | Claro | Oscuro | Aplicación |
 | --- | --- | --- | --- |
@@ -34,4 +34,18 @@ Usar texto e icono para distinguir estados. Combinar el tono de cada aviso con e
 - En la superficie secundaria oscura, el texto auxiliar da 8,28:1, el enlace 7,66:1, el foco 11,48:1 y el contorno funcional 4,00:1.
 - Los pares semánticos indicados en oscuro dan al menos 8,47:1. Recalcula al cambiar un color o al superponer texto sobre una imagen. [WCAG 2.2](https://www.w3.org/TR/WCAG22/)
 
-El par de desplazamiento da 4,02:1 en claro y 6,14:1 en oscuro. El claro usa una variante más oscura para conservar contraste. En colores forzados se usan los del sistema. [Desplazamiento](../icesi/desplazamiento.md)
+El par de desplazamiento da 4,02:1 en claro y 6,14:1 en oscuro. El claro usa una variante más oscura para conservar contraste. En colores forzados se usan los del sistema. [Desplazamiento](../componentes/desplazamiento.md)
+
+## Tipografía, geometría y movimiento
+
+Las decisiones de SandBox tienen precedencia en este perfil. Las variables transversales y sus diferencias se recogen en [tokens CSS](../../assets/tokens.css).
+
+| Propósito | Valor en SandBox |
+| --- | --- |
+| Tipografía | Plus Jakarta Sans. Título 25/33, 28/36 y 30/38 px por ancho. Texto de lectura 15/24 px. Pesos de producto 400, 450, 500, 550, 600 y 650 según función. |
+| Espacio | 4, 8, 12, 16, 24, 32, 48 y 64 px; márgenes de 16–32 px. |
+| Geometría | Radio 0, borde 1 px y marcador activo 3 px. |
+| Elevación y capas | Tarjetas sin sombra. Paneles flotantes con sombra tenue. Franja persistente por encima de la barra lateral y diálogo nativo por encima del contenido. |
+| Movimiento | Feedback de 120 ms, panel local de 160 ms, diálogo de 200 ms y menú superior de 220 ms. Apertura cubic-bezier(.2, 0, 0, 1). Movimiento reducido elimina la animación del prototipo. |
+
+[Perfil SandBox](perfil.md) · [Movimiento compartido](../componentes/movimiento.md)

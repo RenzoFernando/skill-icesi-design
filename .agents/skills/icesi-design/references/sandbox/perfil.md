@@ -38,14 +38,14 @@ Usar escala de separación 4, 8, 12, 16, 24, 32, 48 y 64 px. Usar bordes de 1 px
 - **Encabezado**. Nombre SandBox y botón del menú de navegación a la izquierda. Cuenta, idioma y tema a la derecha. La cabecera es compacta, con altura mínima de 56 px y tipografía propia. Permitir expansión cuando aumente el texto. Reservar el tamaño de título grande para el contenido.
 - **Variante expansible del prototipo v0.4**. Plegada, mostrar el símbolo institucional y los accesos con iconos de 20 px. Expandida, revelar el logotipo horizontal completo, etiquetas de navegación y acceso a las guías base. Usar el azul Icesi detrás de la versión blanca. Tomar el símbolo del recurso institucional que lo proporciona. En escritorio, abrir al entrar con un puntero preciso y cerrar al salir. Proveer botón con estado expandido, apertura explícita para teclado y tacto y cierre con Escape. En móvil, mostrar un panel de navegación activado por el botón.
 - **Cuenta**. Mostrar avatar lineal y nombre legible cuando haya espacio. El desplegable identifica persona y rol con el dato respaldado por la sesión, seguido de «Cerrar sesión». En formato compacto conservar la etiqueta accesible y el nombre dentro del desplegable.
-- **Contexto de página**. Colocar la miga de pan sobre el título de las páginas internas, alineada con la columna de contenido. Título y acción principal en el bloque de contenido. En lector, integrar la versión visible y el acceso al historial a ese bloque. Limitar la cabecera persistente a una franja y compensarla al enfocar o navegar a un ancla. Aplicar el [patrón de navegación](../icesi/navegacion.md).
+- **Contexto de página**. Colocar la miga de pan sobre el título de las páginas internas, alineada con la columna de contenido. Título y acción principal en el bloque de contenido. En lector, integrar la versión visible y el acceso al historial a ese bloque. Limitar la cabecera persistente a una franja y compensarla al enfocar o navegar a un ancla. Aplicar el [patrón de navegación](../componentes/navegacion.md).
 - **Pie**. En flujo normal, alineado con el contenido. Identificación «SandBox · Universidad Icesi». Incluir ayuda, accesibilidad o privacidad únicamente con destinos reales aprobados. En móvil, apilar los enlaces. Mantener la acción de cerrar sesión en cuenta, en una posición coherente entre tamaños.
 
 ## Ritmo de la barra y fondo claro
 
 Como valores del prototipo v0.4, abrir al pasar el puntero después de 120 ms, esperar 280 ms al salir y animar el ancho en 220 ms. Volver a entrar cancela el cierre pendiente. El botón responde de inmediato y la preferencia de movimiento reducido suprime la animación. Evaluar estos valores en el uso real antes de trasladarlos a otro producto.
 
-El modo claro v0.4 usa lienzo blanco. Los límites de paneles, el espaciado y un acento institucional indican agrupaciones. Las vistas de trabajo siguen siendo fluidas y el lector conserva su ancho de línea. La ilustración del prototipo es un ejemplo. Los recursos ilustrados futuros se rigen por la [guía de ilustración](../icesi/ilustracion-e-iconos.md).
+El modo claro v0.4 usa lienzo blanco. Los límites de paneles, el espaciado y un acento institucional indican agrupaciones. Las vistas de trabajo siguen siendo fluidas y el lector conserva su ancho de línea. La ilustración del prototipo es un ejemplo. Los recursos ilustrados futuros se rigen por la [guía de ilustración](../componentes/ilustracion-e-iconos.md).
 
 ## Oscuro en el prototipo v0.5
 
@@ -57,4 +57,8 @@ En escritorio, la barra fija toma del Portal de Estudiantes la idea de acceso r�
 
 El botón «Menú» abre bajo la cabecera un plano carbón inspirado en la apertura superior de la web de Icesi. Agrupa Proyectos, Catálogo y Guías base en tres columnas amplias y en una columna en móvil. El plano usa amarillo para encabezados y selección. El cierre queda en su cabecera, incluso cuando el menú debe desplazarse. Entra en 220 ms con un recorrido vertical corto. Con movimiento reducido se abre sin transición.
 
-Por debajo de 1024 px, el botón reúne todos los destinos y la barra lateral queda fuera de la vista. Se conserva el punto de lectura al cerrar con Escape, el botón de cierre o el fondo. Seleccionar un enlace lleva a su destino y actualiza la miga o el título. La variante expansible de v0.4 documenta una interacción distinta que se puede evaluar en otras superficies. [Navegación](../icesi/navegacion.md) · [Desplazamiento](../icesi/desplazamiento.md) · [Tokens](tokens.md)
+Por debajo de 1024 px, el botón reúne todos los destinos y la barra lateral queda fuera de la vista. Se conserva el punto de lectura al cerrar con Escape, el botón de cierre o el fondo. Seleccionar un enlace lleva a su destino y actualiza la miga o el título. La variante expansible de v0.4 documenta una interacción distinta que se puede evaluar en otras superficies. [Navegación](../componentes/navegacion.md) · [Desplazamiento](../componentes/desplazamiento.md) · [Tokens](tokens.md)
+
+## Formularios de SandBox
+
+Mantén la etiqueta superior de forma persistente. Usa la referencia compartida para estados, validación, ayuda, agrupación y foco. La etiqueta flotante queda disponible como variante general para otros productos y se muestra en el muestrario. [Formularios](../componentes/formularios.md)

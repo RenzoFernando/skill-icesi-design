@@ -28,3 +28,9 @@ Comprobar estado normal, hover cuando haya puntero, foco visible, presionado, se
 - **Títulos balanceados.** Aplicar `text-wrap: balance` a los encabezados cortos y probar los nombres largos en ambos idiomas. Mantener el flujo normal como respaldo y dejar que palabras o códigos muy largos puedan partirse. Los párrafos extensos conservan su composición de lectura. [MDN, text-wrap-style](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/text-wrap-style)
 - **Ancho estable.** Reservar el espacio de la barra de desplazamiento con `scrollbar-gutter: stable` donde su aparición mueva columnas. Mantener el tamaño de botones y filas al pasar el puntero o recibir foco. Usar fondo, contorno o marcador existente para indicar estado sin desplazar el contenido. [MDN, scrollbar-gutter](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/scrollbar-gutter)
 - **Números comparables.** Usar `font-variant-numeric: tabular-nums` en números de versión, datos tabulados y medidas que se actualizan. Mantener la tipografía normal en texto corrido. [MDN, font-variant-numeric](https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/font-variant-numeric)
+
+## Variantes de componentes
+
+La etiqueta superior es la predeterminada de implementación y permanece en SandBox. La variante flotante de ic_forms tiene etiqueta persistente y puede aplicarse cuando el espacio, el nombre y los estados lo permitan. El [contrato de formularios](formularios.md) cubre campos, opciones, errores y pasos.
+
+La elevación de la propuesta compartida es cero en tarjetas y superficies de trabajo. Un menú o diálogo superpuesto puede tener una sombra leve para separar planos. Mantén radio cero en controles y tarjetas del muestrario. Las esquinas computadas de un producto existente se registran en [evidencia](evidencia.md) y se evalúan dentro de su perfil.

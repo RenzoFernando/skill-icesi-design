@@ -19,4 +19,4 @@ Usar `is_working` para la versión de trabajo y estado `approved` de la guía pe
 
 ## Continuidad de lectura
 
-Al abrir una guía por primera vez, presenta la miga, el título y el contexto de versión. Si el enlace incluye una sección, muestra su encabezado completo bajo la cabecera y actualiza el índice. Al volver desde otro destino restaura la posición de lectura si existe y enfoca un punto de contexto que no interrumpa la lectura. Comprueba rutas con y sin ancla, dos versiones del mismo proyecto y el regreso desde el historial. [Desplazamiento](../icesi/desplazamiento.md)
+Al abrir una guía por primera vez, presenta la miga, el título y el contexto de versión. Si el enlace incluye una sección, muestra su encabezado completo bajo la cabecera y actualiza el índice. Al volver desde otro destino restaura la posición de lectura si existe y enfoca un punto de contexto que no interrumpa la lectura. Comprueba rutas con y sin ancla, dos versiones del mismo proyecto y el regreso desde el historial. [Desplazamiento](../componentes/desplazamiento.md)

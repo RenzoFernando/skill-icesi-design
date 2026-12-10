@@ -1,6 +1,6 @@
 ---
 name: icesi-design
-description: Diseña, implementa o revisa interfaces web de Universidad Icesi y del proyecto SandBox. Usa esta skill para pantallas, componentes, prototipos y auditorías de interfaz Icesi, incluidos navegación, estados, accesibilidad y flujos de guías en SandBox. Para tareas de backend, aplícala cuando el cambio afecte a un comportamiento visible.
+description: Diseña, implementa y audita portales, Biblioteca y demás interfaces digitales de Universidad Icesi. Cubre formularios y trámites, catálogos, páginas editoriales y aplicaciones académicas. Aplica marca, tokens, componentes, accesibilidad y patrones responsive. Incluye el perfil específico de SandBox para proyectos, guías y versiones.
 ---
 
 # Skill Icesi Design
@@ -13,25 +13,28 @@ Identifica el producto, la pantalla, la persona usuaria y su siguiente acción. 
 | --- | --- |
 | Diseñar o prototipar | Identifica las decisiones de marca, la acción principal y los estados que cambian el recorrido. Entrega la composición, su adaptación a pantallas estrechas y los estados relevantes. Si usas datos ficticios, identifícalos. |
 | Implementar | Revisa los componentes, tokens y patrones vigentes del proyecto. Cuando una acción dependa del servidor, comprueba su contrato antes de mostrarla como disponible. Prueba el recorrido y sus estados en la interfaz que se pueda ejecutar. |
-| Revisar | Examina la pantalla y las reglas aplicables. Documenta hallazgos con evidencia, impacto, ubicación y corrección sugerida. Usa los [criterios de revisión](references/icesi/revision.md). |
+| Revisar | Examina la pantalla y las reglas aplicables. Documenta hallazgos con evidencia, impacto, ubicación y corrección sugerida. Usa los [criterios de revisión](references/componentes/revision.md). |
 
-Usa el manual vigente de Icesi para los activos y usos de marca. Aplica las decisiones aprobadas del producto a su interfaz. Trata los ejemplos del prototipo como referencia visual y verifica aparte las capacidades de producción. Para otro proyecto Icesi, consulta sus decisiones propias antes de usar valores de SandBox.
+Usa el manual vigente para los usos de marca. Identifica cada regla como **norma**, **observación con alcance**, **propuesta compartida** o **decisión de producto**. Toma los [tokens y activos locales](assets/tokens.css) como base de implementación ajustable y compara con la [evidencia visual y mediciones](references/componentes/evidencia.md). Verifica las capacidades de producción por separado. Carga el perfil SandBox cuando el trabajo corresponda a ese producto.
 
 ## Referencias compartidas
 
 | Tarea | Consulta |
 | --- | --- |
-| Logotipo, colores y tipografía | [Marca](references/icesi/marca.md) |
-| Evaluar una página frente al manual, la web y el Portal de Estudiantes | [Identidad digital](references/icesi/identidad-digital.md) |
-| Encuadre, fotografías de comunidad y composición editorial | [Fotografía y composición](references/icesi/fotografia-editorial.md) |
-| Usar el ancho disponible y ordenar espacios en blanco | [Retícula y espacio](references/icesi/reticula-y-espacio.md) |
-| Barra, miga de pan, índice o submenú | [Navegación](references/icesi/navegacion.md) |
-| Scroll, barra verde y cabeceras persistentes | [Desplazamiento](references/icesi/desplazamiento.md) |
-| Botones, formularios, estados, mensajes y jerarquía | [Componentes y estados](references/icesi/componentes-y-estados.md) |
-| Transiciones, retardos de puntero y movimiento reducido | [Movimiento](references/icesi/movimiento.md) |
-| Teclado, tacto, foco, tamaño de controles y contraste | [Accesibilidad](references/icesi/accesibilidad.md) |
-| Tema claro u oscuro, idioma y localización | [Temas e idioma](references/icesi/temas-e-idioma.md) |
-| Iconos funcionales, ilustraciones y activos visuales | [Iconos e ilustración](references/icesi/ilustracion-e-iconos.md) |
+| Logotipo, colores y tipografía | [Marca](references/componentes/marca.md) |
+| Evaluar una página frente al manual, la web y el Portal de Estudiantes | [Identidad digital](references/componentes/identidad-digital.md) |
+| Encuadre, fotografías de comunidad y composición editorial | [Fotografía y composición](references/componentes/fotografia-editorial.md) |
+| Usar el ancho disponible y ordenar espacios en blanco | [Retícula y espacio](references/componentes/reticula-y-espacio.md) |
+| Barra, miga de pan, índice o submenú | [Navegación](references/componentes/navegacion.md) |
+| Scroll, barra verde y cabeceras persistentes | [Desplazamiento](references/componentes/desplazamiento.md) |
+| Botones, estados, mensajes y jerarquía | [Componentes y estados](references/componentes/componentes-y-estados.md) |
+| Campos, búsqueda, validación, pasos y cierre de un trámite | [Formularios](references/componentes/formularios.md) |
+| Orden y adaptación de portadas, servicios, formularios, catálogos y artículos | [Plantillas](references/componentes/plantillas.md) |
+| Capturas de Icesi, estilos medidos, tema oscuro y límites del recorrido | [Evidencia](references/componentes/evidencia.md) |
+| Transiciones, retardos de puntero y movimiento reducido | [Movimiento](references/componentes/movimiento.md) |
+| Teclado, tacto, foco, tamaño de controles y contraste | [Accesibilidad](references/componentes/accesibilidad.md) |
+| Tema claro u oscuro, idioma y localización | [Temas e idioma](references/componentes/temas-e-idioma.md) |
+| Iconos funcionales, ilustraciones y activos visuales | [Iconos e ilustración](references/componentes/ilustracion-e-iconos.md) |
 
 ## Perfil de SandBox
 

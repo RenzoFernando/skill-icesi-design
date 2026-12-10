@@ -1,20 +1,20 @@
 # Skill Icesi Design
 
-Skill de diseño para interfaces web vinculadas a la Universidad Icesi. SandBox es el primer perfil de producto. Las guías institucionales de marca se consultan en su fuente oficial.
+Guía de diseño digital de referencia para quienes construyen interfaces vinculadas a la Universidad Icesi. Reúne identidad institucional, patrones observados y decisiones de implementación para formularios, catálogos, portadas, artículos y aplicaciones de trabajo. SandBox conserva su perfil y demostración propios.
 
+- [Muestrario interactivo en GitHub Pages](https://renzofernando.github.io/skill-icesi-design/)
 - [Entrada de la skill](.agents/skills/icesi-design/SKILL.md)
-- [Reglas compartidas de Icesi](.agents/skills/icesi-design/references/icesi/)
-- [Identidad digital observada](.agents/skills/icesi-design/references/icesi/identidad-digital.md)
-- [Perfil de SandBox](.agents/skills/icesi-design/references/sandbox/)
-- [Prototipo SandBox en GitHub Pages](https://renzofernando.github.io/skill-icesi-design/)
-- [Archivo index.html](index.html)
+- [Referencias por componente](.agents/skills/icesi-design/references/componentes/)
+- [Capturas y mediciones](.agents/skills/icesi-design/references/componentes/evidencia.md)
+- [Tokens CSS](.agents/skills/icesi-design/assets/tokens.css)
+- [Demostración de SandBox](sandbox/index.html) y [perfil de producto](.agents/skills/icesi-design/references/sandbox/)
 
 ## Uso
 
-Abre el repositorio en Codex y pide una tarea de diseño, implementación o revisión. Puedes invocar la skill con `$icesi-design`. Para usarla desde otros proyectos, coloca la carpeta `.agents/skills/icesi-design` en tu directorio personal `.agents/skills`. [Ubicaciones de skills en Codex](https://learn.chatgpt.com/docs/build-skills#where-codex-loads-local-skills)
-
-Abre `index.html` en la raíz del clon para recorrer la demostración con datos ficticios. Las referencias de SandBox identifican qué partes son decisiones de producto y cuáles son valores del prototipo.
+- En Codex, abre el repositorio y pide una tarea de diseño, implementación o revisión. Puedes invocar la skill con $icesi-design. Para instalarla en otro proyecto, copia el directorio completo .agents/skills/icesi-design en el .agents/skills del proyecto o en tu directorio personal. [Ubicaciones en Codex](https://developers.openai.com/codex/skills/)
+- En Claude Code, copia ese mismo directorio completo a .claude/skills/icesi-design en el proyecto de destino, o a ~/.claude/skills/icesi-design para tu usuario. También puedes usar python scripts/install_skill.py claude --project "ruta-al-proyecto" desde este clon. [Ubicaciones en Claude Code](https://code.claude.com/docs/en/skills)
+- Abre index.html en el navegador para recorrer las muestras y sandbox/index.html para probar el flujo de guías con datos ficticios.
 
 ## Mantenimiento
 
-Edita una regla compartida en `references/icesi/` y una decisión de SandBox en `references/sandbox/`. Tras cambiar rutas o agregar una referencia, ejecuta `python scripts/check_links.py` desde la raíz. Usa los [casos de evaluación](evals/casos.md) para comprobar la selección de la skill y la calidad de las entregas. Consulta los [ejemplos en los que se basa la estructura](evals/referencias.md).
+Actualiza la regla transversal bajo references/componentes/ y la decisión específica de SandBox bajo references/sandbox/. Registra las mediciones con fuente, fecha y alcance. Conserva la evidencia pública o visualizaciones propias. Si editas los tokens o activos del paquete, ejecuta python scripts/stage_site_assets.py para sincronizar la copia pública. Ejecuta python scripts/check_links.py desde la raíz y consulta los [casos de evaluación](evals/casos.md) y las [referencias de estructura](evals/referencias.md).

@@ -1,6 +1,6 @@
 # Proyectos, clasificación y generación
 
-«Mis proyectos» reúne el recorrido privado y «Catálogo de guías» abre las guías base. El proyecto mantiene un contexto reconocible desde la caracterización hasta el historial. «Trabajos» puede aparecer como actividad dentro del proyecto. Usar nombres de pantallas y navegación visibles aunque varias vistas compartan un mismo diseño. Mostrar el árbol de ubicación con la [miga de pan](../icesi/navegacion.md), incluida al seguir un enlace directo a una guía o versión histórica.
+«Mis proyectos» reúne el recorrido privado y «Catálogo de guías» abre las guías base. El proyecto mantiene un contexto reconocible desde la caracterización hasta el historial. «Trabajos» puede aparecer como actividad dentro del proyecto. Usar nombres de pantallas y navegación visibles aunque varias vistas compartan un mismo diseño. Mostrar el árbol de ubicación con la [miga de pan](../componentes/navegacion.md), incluida al seguir un enlace directo a una guía o versión histórica.
 
 ## Clasificación y cobertura
 
