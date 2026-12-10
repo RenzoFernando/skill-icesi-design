@@ -6,7 +6,7 @@
 - **Mantener la geometría.** Usar superficies rectas. En superficies anidadas, alinear los bordes; con radio 0 en ambas, usar separación o una línea compartida. Usar blanco como superficie de lectura preferente en claro y aplicar fondos suaves a agrupaciones concretas.
 - **Aprovechar sin estirar.** En anchos muy grandes, medir columnas y densidad con contenido real. Una página de trabajo puede usar todo el ancho disponible mientras el texto del lector conserva su medida. En móvil, anteponer el recorrido, el foco y la continuidad.
 
-La Biblioteca muestra cómo agrupar recursos en tarjetas sobre blanco y usar azul para la cabecera. SandBox aplica ese criterio de agrupación a su propia retícula. [Biblioteca Icesi](https://www.icesi.edu.co/biblioteca/) · [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/)
+La Biblioteca muestra cómo agrupar recursos en tarjetas sobre blanco y usar azul para la cabecera. [Biblioteca Icesi](https://www.icesi.edu.co/biblioteca/) · [Formación e investigación](https://www.icesi.edu.co/biblioteca/formacion-investigacion/)
 
 ## Decidir dónde usar el ancho
 
@@ -14,4 +14,4 @@ En un catálogo, ensancha la retícula cuando permite mostrar más recursos con 
 
 ## Escala compartida de implementación
 
-Usa 4, 8, 12, 16, 20, 24, 32, 48 y 64 px, definidos en rem en [tokens.css](../../assets/tokens.css). Empieza con 4–8 entre icono y texto, 12–16 entre campos, 16–24 en interior de tarjetas y 32–64 entre secciones. El margen exterior del muestrario se adapta de 16 a 48 px. Estos valores son una propuesta, informada por las [mediciones por plantilla](evidencia.md#plantillas-y-referencias-visuales). SandBox conserva su escala propia. [Plantillas](plantillas.md)
+Usa 4, 8, 12, 16, 20, 24, 32, 48 y 64 px, definidos en rem en [tokens.css](../../assets/tokens.css). Empieza con 4–8 entre icono y texto, 12–16 entre campos, 16–24 en interior de tarjetas y 32–64 entre secciones. El margen exterior del muestrario se adapta de 16 a 48 px. Estos valores son una propuesta, informada por las [mediciones por plantilla](evidencia.md#plantillas-y-referencias-visuales). Cada producto valida su escala con sus propias pantallas. [Plantillas](plantillas.md)

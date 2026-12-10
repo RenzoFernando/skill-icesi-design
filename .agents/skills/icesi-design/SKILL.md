@@ -1,6 +1,6 @@
 ---
 name: icesi-design
-description: Diseña, implementa y audita portales, Biblioteca y demás interfaces digitales de Universidad Icesi. Cubre formularios y trámites, catálogos, páginas editoriales y aplicaciones académicas. Aplica marca, tokens, componentes, accesibilidad y patrones responsive. Incluye el perfil específico de SandBox para proyectos, guías y versiones.
+description: Diseña, implementa y audita portales, Biblioteca y demás interfaces digitales de Universidad Icesi. Cubre formularios y trámites, catálogos, páginas editoriales y aplicaciones académicas. Aplica marca, tokens, componentes, accesibilidad y patrones responsive. Resuelve también la presentación accesible de medios, documentos, datos y noticias.
 ---
 
 # Skill Icesi Design
@@ -15,7 +15,7 @@ Identifica el producto, la pantalla, la persona usuaria y su siguiente acción. 
 | Implementar | Revisa los componentes, tokens y patrones vigentes del proyecto. Cuando una acción dependa del servidor, comprueba su contrato antes de mostrarla como disponible. Prueba el recorrido y sus estados en la interfaz que se pueda ejecutar. |
 | Revisar | Examina la pantalla y las reglas aplicables. Documenta hallazgos con evidencia, impacto, ubicación y corrección sugerida. Usa los [criterios de revisión](references/componentes/revision.md). |
 
-Usa el manual vigente para los usos de marca. Identifica cada regla como **norma**, **observación con alcance**, **propuesta compartida** o **decisión de producto**. Toma los [tokens y activos locales](assets/tokens.css) como base de implementación ajustable y compara con la [evidencia visual y mediciones](references/componentes/evidencia.md). Verifica las capacidades de producción por separado. Carga el perfil SandBox cuando el trabajo corresponda a ese producto.
+Usa el manual vigente para los usos de marca. Identifica cada regla como **norma**, **observación con alcance**, **propuesta compartida** o **decisión de producto**. Toma los [tokens y activos locales](assets/tokens.css) como base de implementación ajustable y compara con la [evidencia visual y mediciones](references/componentes/evidencia.md). Verifica las capacidades de producción por separado. Identifica la decisión propia del proyecto cuando haya varias variantes cubiertas.
 
 ## Referencias compartidas
 
@@ -35,12 +35,11 @@ Usa el manual vigente para los usos de marca. Identifica cada regla como **norma
 | Teclado, tacto, foco, tamaño de controles y contraste | [Accesibilidad](references/componentes/accesibilidad.md) |
 | Tema claro u oscuro, idioma y localización | [Temas e idioma](references/componentes/temas-e-idioma.md) |
 | Iconos funcionales, ilustraciones y activos visuales | [Iconos e ilustración](references/componentes/ilustracion-e-iconos.md) |
-
-## Perfil de SandBox
-
-- [Perfil y disposición](references/sandbox/perfil.md) y [tokens](references/sandbox/tokens.md) para el lienzo, la tipografía, las superficies rectas y la barra.
-- [Proyectos y clasificación](references/sandbox/proyectos-y-clasificacion.md), [lector y versiones](references/sandbox/lector-y-versiones.md) y [cuenta](references/sandbox/cuenta.md) para cada recorrido.
-- [Contrato de referencia](references/sandbox/contrato-api.md) para identificar operaciones, estados y permisos que debas contrastar con el backend vigente. [Verificación](references/sandbox/verificacion.md) para los casos de SandBox.
+| Buscar, elegir y publicar insumos institucionales | [Recursos y procedencia](references/componentes/recursos.md) |
+| Fotografía, recortes, video, audio y transcripción | [Imágenes y medios](references/componentes/imagenes-y-medios.md) |
+| PDF, Word, presentaciones, hojas y visores | [Documentos e incrustaciones](references/componentes/documentos-e-incrustaciones.md) |
+| Cronologías, árboles, diagramas, tablas, mapas y datos | [Diagramas y datos](references/componentes/diagramas-y-datos.md) |
+| Noticias, enlaces, avisos, menús y diálogos | [Contenido y paneles](references/componentes/contenido-y-paneles.md) |
 
 ## Entrega
 

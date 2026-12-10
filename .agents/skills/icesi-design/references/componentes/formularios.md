@@ -8,7 +8,6 @@
 | --- | --- |
 | Propuesta compartida para un formulario nuevo | Mostrar arriba una etiqueta visible y persistente, vinculada con label/for o equivalente. Es el punto de partida para nombres largos, ayudas, traducciones y formularios de varias columnas. |
 | Variante observada y compatible | La etiqueta flotante sirve en controles de texto compactos. Sigue siendo la etiqueta nativa y permanece visible en reposo, foco, con valor, autofill, error y deshabilitado. Pasa al borde superior sin cubrir texto ni asterisco. Si no cabe tras el reflujo, usa la etiqueta superior. |
-| SandBox | Mantener etiquetas superiores en sus formularios. Cambiar esa variante requiere comprobar densidad y legibilidad con los campos reales. |
 
 Usar el placeholder para un ejemplo breve o para indicar que la lista admite búsqueda. Mantener ayuda y unidades fuera del placeholder. Colocar «Campos obligatorios» cerca del inicio si se usa asterisco, y declarar required o aria-required según el tipo de control. Un asterisco visual puede quedar fuera del borde si comparte la línea y la etiqueta conserva su asociación. [NN/g, etiquetas y placeholders](https://www.nngroup.com/articles/form-design-placeholders/) · [W3C, instrucciones de formulario](https://www.w3.org/WAI/tutorials/forms/instructions/) · [Material Design 3, campos](https://m3.material.io/components/text-fields/overview)
 

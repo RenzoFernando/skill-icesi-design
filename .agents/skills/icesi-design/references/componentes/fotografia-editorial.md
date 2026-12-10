@@ -15,3 +15,5 @@
 - Usa la cenefa institucional cuando corresponda a una pieza editorial y con la construcción del manual. En un control funcional, la alineación y el contraste cumplen la función de orientar.
 
 Fuentes: [Manual 2026, fotografía](https://www.icesi.edu.co/wp-content/uploads/2026/05/Manual-de-marca-2026-2.pdf#page=37) · [Composición e imágenes](https://www.icesi.edu.co/wp-content/uploads/2026/05/Manual-de-marca-2026-2.pdf#page=74) · [Ejemplos web](https://www.icesi.edu.co/wp-content/uploads/2026/05/Manual-de-marca-2026-2.pdf#page=100)
+
+Para proporciones, resoluciones exportadas, fondos, variantes responsivas y alternativas de lectura, consulta [Imágenes y medios](imagenes-y-medios.md). El muestrario usa la fotografía de Espacios espacios-DSC03039.jpg con encuadres adaptados y crédito del Banco de insumos institucional. [Banco oficial](https://banco-de-insumos-institucional.lovable.app/)

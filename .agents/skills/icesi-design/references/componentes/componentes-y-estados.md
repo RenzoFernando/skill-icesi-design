@@ -4,7 +4,7 @@
 - Usar el mismo verbo para la misma acción en menús, formularios y confirmaciones. Emplear verbos distintos para efectos distintos, como «Abrir», «Restaurar» y «Aceptar». En el formulario, mantener campos, etiquetas y ayudas juntos y elegir valores iniciales cuando se puedan justificar. [Apple HIG, Design principles](https://developer.apple.com/design/human-interface-guidelines/design-principles/)
 - Confirmar resultados cerca de la acción. Enviar el foco a un error que requiere intervención y explicar cómo recuperarse. Antes de sustituir una versión final, identificar la versión entrante y la que quedará en el historial. Preservar el texto de un ajuste al cancelar su confirmación de descarte. [Nielsen Norman Group, heurísticas de usabilidad](https://www.nngroup.com/articles/ten-usability-heuristics/)
 
-Estas fuentes orientan el comportamiento. Los colores, la tipografía, la geometría y el uso del logotipo siguen el Manual de Icesi y los tokens de SandBox.
+Estas fuentes orientan el comportamiento. Los colores, la tipografía, la geometría y el uso del logotipo siguen el Manual de Icesi y los tokens de la interfaz.
 
 ## Comportamientos
 
@@ -31,6 +31,6 @@ Comprobar estado normal, hover cuando haya puntero, foco visible, presionado, se
 
 ## Variantes de componentes
 
-La etiqueta superior es la predeterminada de implementación y permanece en SandBox. La variante flotante de ic_forms tiene etiqueta persistente y puede aplicarse cuando el espacio, el nombre y los estados lo permitan. El [contrato de formularios](formularios.md) cubre campos, opciones, errores y pasos.
+La etiqueta superior es la predeterminada de implementación. La variante flotante de ic_forms tiene etiqueta persistente y puede aplicarse cuando el espacio, el nombre y los estados lo permitan. El [contrato de formularios](formularios.md) cubre campos, opciones, errores y pasos.
 
 La elevación de la propuesta compartida es cero en tarjetas y superficies de trabajo. Un menú o diálogo superpuesto puede tener una sombra leve para separar planos. Mantén radio cero en controles y tarjetas del muestrario. Las esquinas computadas de un producto existente se registran en [evidencia](evidencia.md) y se evalúan dentro de su perfil.

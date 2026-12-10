@@ -76,14 +76,73 @@ async function examples(page) {
 
   await page.getByRole('link', { name: 'Componentes', exact: true }).click();
   await page.getByRole('heading', { name: 'Fundamentos y componentes' }).waitFor();
-  await page.getByLabel('Tema').selectOption('dark');
+  const theme = page.locator('#theme-trigger');
+  const themeMenu = page.getByRole('menu', { name: 'Tema de apariencia' });
+  await theme.focus();
+  await page.keyboard.press('ArrowDown');
+  await themeMenu.waitFor();
+  assert.equal(await theme.getAttribute('aria-expanded'), 'true');
+  assert.equal(await themeMenu.getByRole('menuitemradio').count(), 3);
+  await page.keyboard.press('End');
+  await page.waitForFunction(() => document.activeElement.dataset.themeChoice === 'dark');
+  await page.keyboard.press('Enter');
+  await themeMenu.waitFor({ state: 'hidden' });
   assert.equal(await page.locator('html').getAttribute('data-theme'), 'dark');
+  assert.equal(await theme.locator('use').first().getAttribute('href'), '#moon');
+  await page.waitForFunction(() => document.activeElement.id === 'theme-trigger');
   await audit(page, 'Componentes en oscuro');
   await page.reload();
-  assert.equal(await page.getByLabel('Tema').inputValue(), 'dark');
+  assert.equal(await theme.getAttribute('aria-label'), 'Tema: Oscuro');
+  await theme.click();
+  await page.keyboard.press('Escape');
+  await themeMenu.waitFor({ state: 'hidden' });
+  await page.waitForFunction(() => document.activeElement.id === 'theme-trigger');
+  await page.emulateMedia({colorScheme:'dark'});
+  await theme.click();
+  await themeMenu.getByRole('menuitemradio', {name:'Sistema'}).click();
+  assert.equal(await page.locator('html').getAttribute('data-theme'), null);
+  assert.equal(await page.locator('body').evaluate(el=>getComputedStyle(el).backgroundColor),'rgb(18, 18, 18)');
 
-  await page.getByRole('link', { name: 'SandBox', exact: true }).click();
-  await page.getByRole('heading', { name: 'Mis proyectos', exact: true }).waitFor();
+  await page.getByRole('link', { name: 'Ver muestras de recursos', exact: true }).click();
+  await page.getByRole('heading', { name: 'Recursos y contenido', exact: true }).waitFor();
+  await audit(page, 'Recursos en oscuro');
+  await page.getByRole('link', { name: 'Documentos', exact: true }).click();
+  await page.waitForFunction(() => document.activeElement.id === 'documentos');
+  assert.equal(await page.locator('.document-preview iframe').count(),0);
+  await page.getByText('Mostrar vista previa del PDF',{exact:true}).click();
+  const pdf = page.locator('iframe[title="Vista previa de la ficha de publicación en PDF"]');
+  await pdf.waitFor();
+  assert.equal(await pdf.getAttribute('src'),'site/assets/recursos/ficha-publicacion.pdf');
+  await page.getByText('Mostrar vista previa del PDF',{exact:true}).click();
+  await page.getByText('Mostrar versión web de ejemplo',{exact:true}).click();
+  await page.frameLocator('[title="Versión web de una carta institucional de ejemplo"]')
+    .getByRole('heading',{name:'Carta institucional de ejemplo'}).waitFor();
+  await page.getByText('Mostrar versión web de ejemplo',{exact:true}).click();
+  await page.getByText('Consultar relaciones en tabla',{exact:true}).click();
+  await page.getByRole('table',{name:'Relaciones del proceso'}).waitFor();
+  const openDialog = page.getByRole('button',{name:'Abrir detalles del recurso'});
+  await openDialog.click();
+  const dialog = page.getByRole('dialog',{name:'Antes de publicar un recurso'});
+  await dialog.waitFor();
+  await audit(page, 'Diálogo de recurso');
+  await page.keyboard.press('Escape');
+  await dialog.waitFor({state:'hidden'});
+  await page.waitForFunction(() => document.activeElement.id === 'resource-dialog-trigger');
+  const state = await page.locator('video').evaluate(async el=>{
+    await el.play();
+    el.pause();
+    return [el.duration, el.textTracks.length];
+  });
+  assert.deepEqual(state,[7,1]);
+  const duration = await page.locator('audio').evaluate(async el=>{
+    await el.play();
+    el.pause();
+    return el.duration;
+  });
+  assert.ok(duration>=3 && duration<3.2);
+  await page.getByRole('link',{name:'Plantillas',exact:true}).click();
+  await page.getByRole('link',{name:'Explorar plantillas',exact:true}).click();
+  await page.waitForFunction(()=>document.activeElement.id==='examples-heading');
 }
 
 (async () => {
@@ -97,16 +156,21 @@ async function examples(page) {
   page.on('pageerror', error => errors.push(error.message));
   await examples(page);
 
-  for (const width of [360, 768, 1280, 1920]) {
+  for (const width of [320, 360, 768, 1280, 1920]) {
     const context = await browser.newContext({viewport:{width,height:900},hasTouch:width===360});
     const sample = await context.newPage();
     sample.on('pageerror', error => errors.push(error.message));
-    for (const route of ['inicio','catalogo','formulario','articulo','componentes']) {
+    for (const route of ['inicio','catalogo','formulario','articulo','componentes','recursos']) {
       await sample.goto(url + '#' + route);
       await sample.locator('h1').waitFor();
       assert.equal(await sample.evaluate(() => document.documentElement.scrollWidth <= innerWidth), true, route + ' a ' + width);
     }
     if (width === 360) {
+      await sample.getByRole('button',{name:'Tema: Sistema'}).tap();
+      const menu = sample.getByRole('menu',{name:'Tema de apariencia'});
+      await menu.getByRole('menuitemradio',{name:'Claro'}).tap();
+      assert.equal(await sample.locator('html').getAttribute('data-theme'),'light');
+      await sample.getByRole('navigation',{name:'Navegación principal'}).getByRole('link',{name:'Componentes',exact:true}).tap();
       await sample.getByRole('link', {name:'Probar formulario',exact:true}).tap();
       await sample.getByRole('heading', {name:'Solicitar una asesoría'}).waitFor();
     }
@@ -114,5 +178,5 @@ async function examples(page) {
   }
   assert.deepEqual(errors, []);
   await browser.close();
-  console.log('Muestrario verificado en cuatro anchos, teclado, tacto, color, formularios, rutas y axe.');
+  console.log('Muestrario verificado en cinco anchos: tema, medios, documentos, diálogo, rutas, formulario y axe.');
 })().catch(error => { console.error(error); process.exit(1); });

@@ -2,7 +2,7 @@
 
 ## Base para interfaces de trabajo
 
-Los 120, 160 y 200 ms vienen de decisiones de interacción del prototipo de SandBox. Son referencias de implementación. La etiqueta flotante coincide en duración con el formulario observado, con su propia curva. Consulta [movimiento medido](evidencia.md#movimiento-medido) y [tokens](../../assets/tokens.css).
+Los 120, 160 y 200 ms son referencias de implementación para interfaces de trabajo. La etiqueta flotante coincide en duración con el formulario observado, con su propia curva. Consulta [movimiento medido](evidencia.md#movimiento-medido) y [tokens](../../assets/tokens.css).
 
 | Evento | Duración propuesta | Efecto |
 | --- | --- | --- |

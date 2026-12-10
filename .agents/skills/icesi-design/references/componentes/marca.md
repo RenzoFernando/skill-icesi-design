@@ -33,3 +33,5 @@ El sitio de Imagen institucional enlaza el manual de febrero de 2026 y un paquet
 - [Logotipo horizontal positivo en color](../../assets/marca/icesi-positivo.svg) y [negativo](../../assets/marca/icesi-negativo.svg), tomados intactos del ZIP oficial enlazado por Icesi. Para firmas verticales, facultades o cobranding, descarga la opción que corresponde desde el banco.
 - [Favicon](../../assets/marca/favicon.png) corresponde a Logo7.png entregado para este muestrario. Conserva el SVG completo para la firma visible.
 - [Fuente variable Plus Jakarta Sans](../../assets/marca/plus-jakarta-sans.woff2) y [licencia OFL](../../assets/marca/OFL.txt). [Imagen institucional, banco y plantilla de presentación](https://www.icesi.edu.co/imagen-institucional/)
+
+Consulta también el [Banco de insumos](https://banco-de-insumos-institucional.lovable.app/) para fotografías, iconos y descriptores. En fotografías, el banco distingue Personas y Espacios y ofrece tamaños de 1080, 1500 y 2160 px. Las plantillas consultadas cubren posts, carruseles y eventos. Cada recurso de la aplicación registra su origen, variante y fecha. [Recursos](recursos.md)

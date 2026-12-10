@@ -7,25 +7,72 @@ const titles = {
   catalogo: 'Catálogo de servicios',
   formulario: 'Solicitar una asesoría',
   articulo: 'Artículo institucional',
-  componentes: 'Fundamentos y componentes'
+  componentes: 'Fundamentos y componentes',
+  recursos: 'Recursos y contenido'
 };
-const theme = document.querySelector('#theme-choice');
+const themeControl = document.querySelector('.theme-control');
+const themeTrigger = document.querySelector('#theme-trigger');
+const themeMenu = document.querySelector('#theme-menu');
+const themeOptions = [...themeMenu.querySelectorAll('[data-theme-choice]')];
 
-try { theme.value = localStorage.getItem('icesi-design-theme') || 'system'; } catch {}
-applyTheme();
-theme.addEventListener('change', () => {
-  applyTheme();
-  try { localStorage.setItem('icesi-design-theme', theme.value); } catch {}
-});
-
-function applyTheme() {
-  if (theme.value === 'light' || theme.value === 'dark') {
-    document.documentElement.dataset.theme = theme.value;
-  } else {
-    theme.value = 'system';
-    delete document.documentElement.dataset.theme;
-  }
+function applyTheme(choice) {
+  const value = choice.dataset.themeChoice;
+  const label = choice.querySelector('span').textContent;
+  if (value === 'system') delete document.documentElement.dataset.theme;
+  else document.documentElement.dataset.theme = value;
+  themeTrigger.querySelector('span').textContent = label;
+  themeTrigger.querySelector('use').setAttribute('href', choice.querySelector('use').getAttribute('href'));
+  themeTrigger.setAttribute('aria-label', 'Tema: ' + label);
+  themeOptions.forEach(option => option.setAttribute('aria-checked', String(option === choice)));
 }
+
+function openTheme(option = themeOptions.find(item => item.getAttribute('aria-checked') === 'true')) {
+  themeMenu.hidden = false;
+  themeTrigger.setAttribute('aria-expanded', 'true');
+  option.focus();
+}
+
+function closeTheme(restoreFocus = false) {
+  if (themeMenu.hidden) return;
+  themeTrigger.setAttribute('aria-expanded', 'false');
+  themeMenu.hidden = true;
+  if (restoreFocus) themeTrigger.focus({ preventScroll: true });
+}
+
+applyTheme(themeOptions.find(item => item.dataset.themeChoice === document.documentElement.dataset.theme) || themeOptions[0]);
+themeTrigger.addEventListener('click', () => {
+  if (themeMenu.hidden) openTheme();
+  else closeTheme(true);
+});
+themeTrigger.addEventListener('keydown', event => {
+  if (event.key === 'ArrowDown' || event.key === 'ArrowUp') {
+    event.preventDefault();
+    openTheme(event.key === 'ArrowDown' ? themeOptions[0] : themeOptions.at(-1));
+  }
+});
+themeMenu.addEventListener('keydown', event => {
+  const current = themeOptions.indexOf(document.activeElement);
+  const count = themeOptions.length;
+  const targets = { ArrowDown: (current + 1) % count, ArrowUp: (current - 1 + count) % count, Home: 0, End: count - 1 };
+  if (Object.hasOwn(targets, event.key)) {
+    event.preventDefault();
+    themeOptions[targets[event.key]].focus();
+  } else if (event.key === 'Escape') {
+    event.preventDefault();
+    closeTheme(true);
+  }
+});
+themeOptions.forEach(option => option.addEventListener('click', () => {
+  applyTheme(option);
+  closeTheme(true);
+  try { localStorage.setItem('icesi-design-theme', option.dataset.themeChoice); } catch {}
+}));
+themeControl.addEventListener('focusout', event => {
+  if (!themeControl.contains(event.relatedTarget)) closeTheme();
+});
+document.addEventListener('pointerdown', event => {
+  if (!themeControl.contains(event.target)) closeTheme();
+});
 
 function normalize(value) {
   return value.normalize('NFD').replace(/\p{Diacritic}/gu, '').toLocaleLowerCase('es').trim();
@@ -274,13 +321,32 @@ function setupForm() {
   });
 }
 
+function setupResources() {
+  const dialog = main.querySelector('#resource-dialog');
+  main.querySelector('#resource-dialog-trigger').addEventListener('click', () => dialog.showModal());
+  for (const preview of main.querySelectorAll('.document-preview')) {
+    preview.addEventListener('toggle', () => {
+      if (!preview.open || preview.querySelector('iframe')) return;
+      const frame = document.createElement('iframe');
+      frame.title = preview.dataset.title;
+      frame.referrerPolicy = 'no-referrer';
+      frame.src = preview.dataset.src;
+      preview.append(frame);
+    });
+  }
+}
+
 let activeRoute = 'inicio';
 function navigate(initial = false) {
   if (location.hash === '#contenido') return;
-  const [requested, section] = location.hash.slice(1).split('/');
+  closeTheme();
+  const [requested, section] = location.hash === '#plantillas' ? ['inicio', 'examples-heading'] : location.hash.slice(1).split('/');
   const route = Object.hasOwn(titles, requested) ? requested : 'inicio';
 
   if (route !== activeRoute) {
+    for (const media of main.querySelectorAll('video, audio')) media.pause();
+    const dialog = main.querySelector('dialog[open]');
+    if (dialog) dialog.close();
     if (!pages.has(route)) {
       const template = document.getElementById(route);
       const nodes = [...template.content.cloneNode(true).children];
@@ -288,17 +354,19 @@ function navigate(initial = false) {
       main.replaceChildren(...nodes);
       if (route === 'catalogo') setupCatalog();
       if (route === 'formulario') setupForm();
+      if (route === 'recursos') setupResources();
     } else {
       main.replaceChildren(...pages.get(route));
     }
     activeRoute = route;
   }
 
-  const target = route === 'articulo' && section ? document.getElementById(section) : null;
+  const target = section ? document.getElementById(section) : null;
   const heading = main.querySelector('h1');
   document.title = 'Icesi Design · ' + titles[route];
   document.querySelectorAll('.top-nav a[href^="#"]').forEach(link => {
-    if (link.hash === '#' + route) link.setAttribute('aria-current', 'page');
+    const tab = route === 'recursos' || route === 'componentes' ? '#componentes' : '#inicio';
+    if (link.hash === tab) link.setAttribute('aria-current', link.hash === '#' + route ? 'page' : 'location');
     else link.removeAttribute('aria-current');
   });
   if (target && main.contains(target)) {

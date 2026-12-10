@@ -4,7 +4,7 @@ Ofrecer «Sistema», «Claro» y «Oscuro». Aplicar la preferencia antes de pin
 
 Aplicar y conservar el tema elegido en el dispositivo al seleccionar la opción.
 
-Mostrar «Español» y «English», con opción de cambio también antes de iniciar sesión. El perfil de SandBox usa español de Colombia (`es-CO`) como idioma predeterminado y `en` para interfaz inglesa. Cambiar `lang` del documento y usar formatos de fecha y números según la configuración regional. Traducir botones, navegación, validaciones, errores, opciones, etiquetas accesibles y estados. Usar catálogos de mensajes con pluralización y espacio para texto expandido. Traducir códigos de estado a microtexto estable. Si la API devuelve texto libre en otro idioma, usar un estado localizado y rotular el detalle original cuando aporte contexto.
+Mostrar «Español» y «English», con opción de cambio también antes de iniciar sesión. Una interfaz para Icesi puede usar español de Colombia como idioma predeterminado y en para su versión inglesa. Cambiar `lang` del documento y usar formatos de fecha y números según la configuración regional. Traducir botones, navegación, validaciones, errores, opciones, etiquetas accesibles y estados. Usar catálogos de mensajes con pluralización y espacio para texto expandido. Traducir códigos de estado a microtexto estable. Si la API devuelve texto libre en otro idioma, usar un estado localizado y rotular el detalle original cuando aporte contexto.
 
 La preferencia de interfaz y el idioma del proyecto o de la guía son independientes. Usar metadatos de idioma para rotular contenido académico, aplicar `lang` al fragmento cuando se conozca y mantener la fuente original, preguntas generadas y aportes del usuario en su idioma. Cualquier traducción editorial o generada de una guía necesita un flujo propio. Cambiar el idioma de interfaz conserva ruta, formulario y versión abierta.
 
@@ -18,4 +18,8 @@ Evita teñir toda una interfaz de trabajo para representar la marca. En el sitio
 
 ## Alcance de las paletas
 
-El formulario público medido tiene fondo oscuro #333333, cabecera #5454E9 y texto blanco. Banner aportó la observación visual de carbón y negro en el Portal de Estudiantes. El lienzo #121212 y las superficies #1D1D1D y #272727 definen la propuesta del muestrario. SandBox usa su propia tabla. Prueba contraste, colores forzados, estado de error y legibilidad de insignias tras alternar tema. Persiste una preferencia de tema sin asociarla a datos de formulario. [Evidencia del tema](evidencia.md#formularios-públicos) · [Tokens](../../assets/tokens.css)
+El formulario público medido tiene fondo oscuro #333333, cabecera #5454E9 y texto blanco. Banner aportó la observación visual de carbón y negro en el Portal de Estudiantes. El lienzo #121212 y las superficies #1D1D1D y #272727 definen la propuesta del muestrario. Cada producto define su tabla de superficies. Prueba contraste, colores forzados, estado de error y legibilidad de insignias tras alternar tema. Persiste una preferencia de tema sin asociarla a datos de formulario. [Evidencia del tema](evidencia.md#formularios-públicos) · [Tokens](../../assets/tokens.css)
+
+## Control de apariencia
+
+Cuando tenga espacio en cabecera, muestra icono y texto activo junto a un chevrón. Usa monitor para Sistema, sol para Claro y luna para Oscuro. Sigue el vocabulario de [iconos lineales](ilustracion-e-iconos.md) y usa la misma geometría en el disparador y cada opción. El menú alinea icono, etiqueta y marca de selección. Permite Enter, flechas, Inicio/Fin, Escape y salida con Tab. Conserva un objetivo táctil de 44 px. Aplica el tema persistido antes de pintar; al elegir Sistema, la interfaz vuelve a seguir el dispositivo. [Menús y paneles](contenido-y-paneles.md)

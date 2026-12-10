@@ -9,6 +9,12 @@
   <link rel="icon" type="image/png" href="site/assets/marca/favicon.png">
   <link rel="stylesheet" href="site/assets/tokens.css">
   <link rel="stylesheet" href="site/demo.css">
+  <script>
+    try {
+      const savedTheme = localStorage.getItem('icesi-design-theme');
+      if (savedTheme === 'light' || savedTheme === 'dark') document.documentElement.dataset.theme = savedTheme;
+    } catch {}
+  </script>
   <script src="site/demo.js" defer></script>
 </head>
 <body>
@@ -18,7 +24,10 @@
     <symbol id="catalog" viewBox="0 0 24 24"><path d="M4 4h6v6H4zm10 0h6v6h-6zM4 14h6v6H4zm10 0h6v6h-6z"/></symbol>
     <symbol id="form" viewBox="0 0 24 24"><path d="M5 3h10l4 4v14H5zm10 0v5h4M8 12h8m-8 4h6"/></symbol>
     <symbol id="article" viewBox="0 0 24 24"><path d="M4 5h16v14H4zm3 4h4v5H7zm7 0h3m-3 3h3m-10 5h10"/></symbol>
-    <symbol id="theme" viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v16m0-13L7 12m5-1-5 5m5-1-3 3"/></symbol>
+    <symbol id="monitor" viewBox="0 0 24 24"><path d="M3 4h18v13H3zM8 21h8m-4-4v4"/></symbol>
+    <symbol id="sun" viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3m0 14v3M2 12h3m14 0h3M5 5l2 2m10 10 2 2M5 19l2-2M17 7l2-2"/></symbol>
+    <symbol id="moon" viewBox="0 0 24 24"><path d="M20 16A8.5 8.5 0 0 1 8 4a8.5 8.5 0 1 0 12 12z"/></symbol>
+    <symbol id="media" viewBox="0 0 24 24"><path d="M3 5h18v14H3zm2 12 5-5 4 4 2-2 3 3"/><circle cx="16" cy="9" r="1"/></symbol>
     <symbol id="check" viewBox="0 0 24 24"><path d="m5 12 4 4 10-10"/></symbol>
     <symbol id="chevron" viewBox="0 0 24 24"><path d="m6 9 6 6 6-6"/></symbol>
   </svg>
@@ -32,12 +41,16 @@
       <nav aria-label="Navegación principal" class="top-nav">
         <a href="#inicio">Plantillas</a>
         <a href="#componentes">Componentes</a>
-        <a href="sandbox/index.html">SandBox <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </nav>
       <div class="theme-control">
-        <svg class="icon" aria-hidden="true"><use href="#theme"/></svg>
-        <label class="visually-hidden" for="theme-choice">Tema</label>
-        <select id="theme-choice"><option value="system">Sistema</option><option value="light">Claro</option><option value="dark">Oscuro</option></select>
+        <button type="button" class="theme-trigger" id="theme-trigger" aria-label="Tema: Sistema" aria-haspopup="menu" aria-expanded="false" aria-controls="theme-menu">
+          <svg class="icon" aria-hidden="true"><use href="#monitor"/></svg><span>Sistema</span><svg class="icon theme-chevron" aria-hidden="true"><use href="#chevron"/></svg>
+        </button>
+        <div id="theme-menu" class="theme-menu" role="menu" aria-label="Tema de apariencia" hidden>
+          <button type="button" role="menuitemradio" aria-checked="true" data-theme-choice="system" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#monitor"/></svg><span>Sistema</span><svg class="icon selection" aria-hidden="true"><use href="#check"/></svg></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme-choice="light" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#sun"/></svg><span>Claro</span><svg class="icon selection" aria-hidden="true"><use href="#check"/></svg></button>
+          <button type="button" role="menuitemradio" aria-checked="false" data-theme-choice="dark" tabindex="-1"><svg class="icon" aria-hidden="true"><use href="#moon"/></svg><span>Oscuro</span><svg class="icon selection" aria-hidden="true"><use href="#check"/></svg></button>
+        </div>
       </div>
     </div>
   </header>
@@ -47,8 +60,8 @@
       <div class="container hero-grid">
         <div>
           <h1>Diseño digital para Universidad Icesi</h1>
-          <p class="lede">Explora cómo aplicar la marca Icesi a un catálogo, un trámite o una publicación, con ejemplos que puedes usar y revisar.</p>
-          <a class="button primary" href="#componentes">Ver componentes <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
+          <p class="lede">Elige una plantilla y recorre una tarea completa. Consulta los componentes y recursos cuando necesites adaptar la interfaz.</p>
+          <a class="button primary" href="#plantillas">Explorar plantillas <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
         </div>
         <div class="brand-board" role="img" aria-label="Ejemplo de firma blanca sobre azul Icesi, con acentos amarillo y verde">
           <img src="site/assets/marca/icesi-negativo.svg" alt="" width="300" height="144">
@@ -56,8 +69,8 @@
         </div>
       </div>
     </section>
-    <section class="container examples" aria-labelledby="examples-heading">
-      <h2 id="examples-heading">Explora las plantillas</h2>
+    <section class="container examples" id="plantillas" aria-labelledby="examples-heading">
+      <h2 id="examples-heading" tabindex="-1">Elige una plantilla</h2>
       <div class="cards">
         <a class="card" href="#catalogo">
           <span class="card-icon"><svg class="icon" aria-hidden="true"><use href="#catalog"/></svg></span>
@@ -74,6 +87,15 @@
           <h3>Artículo institucional</h3><p>Contexto editorial, lectura y acceso a recursos relacionados.</p>
           <span class="card-action">Leer artículo <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></span>
         </a>
+      </div>
+    </section>
+    <section class="resource-entry">
+      <div class="container resource-entry-inner">
+        <div>
+          <h2>Recursos para tus páginas</h2>
+          <p class="lede">Imágenes, medios, documentos, diagramas y contenido editorial en una interfaz Icesi.</p>
+        </div>
+        <a class="button" href="#recursos">Ver muestras de recursos <svg class="icon" aria-hidden="true"><use href="#arrow"/></svg></a>
       </div>
     </section>
   </main>
@@ -230,7 +252,144 @@
           <div class="field"><label for="example-error">Correo</label><input id="example-error" type="email" value="ejemplo" aria-describedby="example-error-message" aria-invalid="true"><p class="message error" id="example-error-message">Escribe un correo con el formato nombre@dominio.com.</p></div>
         </section>
       </div>
-      <p><a href="site/assets/tokens.css">Consultar los tokens CSS</a> · <a href="https://github.com/RenzoFernando/skill-icesi-design/blob/main/.agents/skills/icesi-design/references/componentes/evidencia.md">Consultar las capturas y mediciones</a></p>
+      <p><a href="#recursos">Ver muestras de recursos</a> · <a href="site/assets/tokens.css">Consultar los tokens CSS</a> · <a href="https://github.com/RenzoFernando/skill-icesi-design/blob/main/.agents/skills/icesi-design/references/componentes/evidencia.md">Consultar las capturas y mediciones</a></p>
+    </section>
+  </template>
+
+  <template id="recursos">
+    <section class="container interior resource-page">
+      <nav class="crumb" aria-label="Miga de pan"><a href="#inicio">Inicio</a><span aria-hidden="true">/</span><a href="#componentes">Componentes</a><span aria-hidden="true">/</span><span aria-current="page">Recursos</span></nav>
+      <h1 tabindex="-1">Recursos y contenido</h1>
+      <p class="lede">Muestras para insertar medios, presentar archivos y explicar información compleja.</p>
+      <nav class="resource-index" aria-label="En esta página">
+        <a href="#recursos/medios">Imágenes, video y audio</a>
+        <a href="#recursos/documentos">Documentos</a>
+        <a href="#recursos/visualizacion">Cronologías y diagramas</a>
+        <a href="#recursos/editorial">Noticias y paneles</a>
+      </nav>
+
+      <section class="resource-section" aria-labelledby="medios">
+        <h2 id="medios" tabindex="-1">Imágenes, video y audio</h2>
+        <div class="resource-grid">
+          <figure class="spec resource-sample">
+            <picture class="photo-slot">
+              <source media="(max-width: 640px)" srcset="site/assets/recursos/campus-vertical.webp">
+              <img src="site/assets/recursos/campus-960.webp" srcset="site/assets/recursos/campus-480.webp 480w, site/assets/recursos/campus-960.webp 960w" sizes="(max-width: 900px) 94vw, 46vw" width="960" height="640" alt="Torre de ladrillo y palmeras en el campus de la Universidad Icesi" loading="lazy">
+            </picture>
+            <figcaption><strong>Fotografía de campus</strong><span>Encuadre 3:2 en vistas amplias y 4:3 en móvil.</span><a href="https://banco-de-insumos-institucional.lovable.app/">Ver el banco institucional</a></figcaption>
+          </figure>
+          <section class="spec resource-sample" aria-labelledby="video-muestra">
+            <h3 id="video-muestra">Video con subtítulos</h3>
+            <p class="meta">Preparar una búsqueda · 7 s</p>
+            <video controls playsinline preload="none" width="960" height="540" poster="site/assets/recursos/video-poster.webp" aria-label="Muestra de video, preparar una búsqueda">
+              <source src="site/assets/recursos/preparar-busqueda.mp4" type="video/mp4">
+              <track default kind="captions" srclang="es" label="Español" src="site/assets/recursos/preparar-busqueda.vtt">
+              <a href="site/assets/recursos/preparar-busqueda.mp4">Descargar el video (MP4)</a>
+            </video>
+            <details class="resource-details"><summary>Leer la transcripción descriptiva</summary>
+              <p>Sobre fondo azul aparece «Preparar una búsqueda». Después, una lámina indica «Define tu pregunta» y «Anota dos palabras clave». Se escuchan tres tonos breves. El cierre dice «Guarda tus fuentes».</p>
+            </details>
+          </section>
+          <section class="spec resource-sample" aria-labelledby="audio-muestra">
+            <h3 id="audio-muestra">Audio con transcripción</h3>
+            <p class="meta">Señal sonora de ejemplo · 3 s</p>
+            <audio controls preload="none" aria-label="Señal sonora de tres tonos">
+              <source src="site/assets/recursos/tres-tonos.mp3" type="audio/mpeg">
+              <a href="site/assets/recursos/tres-tonos.mp3">Descargar el audio (MP3)</a>
+            </audio>
+            <details class="resource-details"><summary>Leer la transcripción</summary><p>Se escuchan tres tonos cortos ascendentes, separados por pausas breves.</p></details>
+          </section>
+        </div>
+      </section>
+
+      <section class="resource-section" aria-labelledby="documentos">
+        <h2 id="documentos" tabindex="-1">Documentos</h2>
+        <div class="resource-grid">
+          <article class="spec resource-sample">
+            <h3>Ficha para publicar un recurso</h3>
+            <p class="meta">PDF · Español · Documento de ejemplo</p>
+            <p>Resume qué revisar al publicar una imagen, un video o un documento.</p>
+            <details class="resource-details document-preview" data-src="site/assets/recursos/ficha-publicacion.pdf" data-title="Vista previa de la ficha de publicación en PDF">
+              <summary>Mostrar vista previa del PDF</summary>
+            </details>
+            <a href="site/assets/recursos/ficha-publicacion.pdf">Abrir la ficha (PDF)</a>
+            <a href="https://www.icesi.edu.co/wp-content/uploads/2026/05/Manual-de-marca-2026-2.pdf">Consultar el manual oficial (PDF)</a>
+          </article>
+          <article class="spec resource-sample">
+            <h3>Carta institucional</h3>
+            <p class="meta">DOCX · Español · Universidad Icesi</p>
+            <p>Plantilla editable. La versión web de ejemplo muestra el orden de lectura y la información principal.</p>
+            <details class="resource-details document-preview" data-src="site/assets/recursos/carta.html" data-title="Versión web de una carta institucional de ejemplo">
+              <summary>Mostrar versión web de ejemplo</summary>
+            </details>
+            <a href="https://www.icesi.edu.co/wp-content/uploads/2026/01/Plantilla-carta-institucional.docx">Descargar plantilla de carta (DOCX)</a>
+          </article>
+        </div>
+      </section>
+
+      <section class="resource-section" aria-labelledby="visualizacion">
+        <h2 id="visualizacion" tabindex="-1">Cronologías, árboles y diagramas</h2>
+        <div class="resource-grid">
+          <section class="spec resource-sample" aria-labelledby="timeline-title">
+            <h3 id="timeline-title">Línea de tiempo de una publicación</h3>
+            <ol class="timeline">
+              <li><time datetime="2026-12-01">1 dic 2026</time><strong>Preparar el borrador</strong><p>Definir tema, público y fuentes.</p></li>
+              <li><time datetime="2026-12-04">4 dic 2026</time><strong>Revisar accesibilidad</strong><p>Comprobar imágenes, recursos y enlaces.</p></li>
+              <li><time datetime="2026-12-09">9 dic 2026</time><strong>Publicar</strong><p>Compartir la página y su fecha de actualización.</p></li>
+            </ol>
+          </section>
+          <section class="spec resource-sample" aria-labelledby="tree-title">
+            <h3 id="tree-title">Árbol de recursos</h3>
+            <ul class="resource-tree">
+              <li><details class="resource-details" open><summary>Biblioteca</summary>
+                <ul><li><a href="https://www.icesi.edu.co/biblioteca/recursos-de-informacion/">Recursos de información</a></li><li><a href="https://audiovisuales.icesi.edu.co/">Repositorio audiovisual</a></li></ul>
+              </details></li>
+              <li><details class="resource-details"><summary>Comunicaciones</summary>
+                <ul><li><a href="https://www.icesi.edu.co/imagen-institucional/">Imagen institucional</a></li><li><a href="https://banco-de-insumos-institucional.lovable.app/">Banco de insumos</a></li></ul>
+              </details></li>
+            </ul>
+          </section>
+          <section class="spec resource-sample resource-wide" aria-labelledby="diagram-title">
+            <h3 id="diagram-title">Diagrama de publicación</h3>
+            <figure>
+              <ol class="flow">
+                <li><strong>Preparar</strong><span>Archivo y metadatos</span></li>
+                <li><strong>Revisar</strong><span>Calidad y acceso</span></li>
+                <li><strong>Publicar</strong><span>Ficha y enlace estable</span></li>
+              </ol>
+              <figcaption>La revisión precede a la publicación. Si hay cambios, la pieza vuelve a preparación.</figcaption>
+            </figure>
+            <details class="resource-details"><summary>Consultar relaciones en tabla</summary>
+              <div class="table-wrap"><table><caption>Relaciones del proceso</caption>
+                <thead><tr><th scope="col">Origen</th><th scope="col">Destino</th><th scope="col">Condición</th></tr></thead>
+                <tbody><tr><th scope="row">Preparar</th><td>Revisar</td><td>Archivo y metadatos listos</td></tr><tr><th scope="row">Revisar</th><td>Publicar</td><td>Pieza aprobada</td></tr><tr><th scope="row">Revisar</th><td>Preparar</td><td>Se requieren cambios</td></tr></tbody>
+              </table></div>
+            </details>
+          </section>
+        </div>
+      </section>
+
+      <section class="resource-section" aria-labelledby="editorial">
+        <h2 id="editorial" tabindex="-1">Noticias, enlaces y paneles</h2>
+        <div class="resource-grid">
+          <article class="spec resource-sample">
+            <p class="overline">Biblioteca</p>
+            <h3><a href="#articulo">Encuentra apoyo para tu investigación</a></h3>
+            <p class="meta"><time datetime="2026-12-09">9 de diciembre de 2026</time> · Artículo de ejemplo</p>
+            <p>Una ruta breve para organizar fuentes y solicitar orientación.</p>
+          </article>
+          <section class="spec resource-sample">
+            <h3>Diálogo de consulta</h3>
+            <p>Abre información breve sin perder tu lugar en la página.</p>
+            <button type="button" class="button" id="resource-dialog-trigger">Abrir detalles del recurso</button>
+            <dialog class="resource-dialog" id="resource-dialog" aria-labelledby="resource-dialog-title">
+              <h3 id="resource-dialog-title">Antes de publicar un recurso</h3>
+              <p>Revisa los permisos de uso, la autoría y la alternativa accesible. Conserva la fecha y el enlace a la fuente.</p>
+              <form method="dialog"><button class="button primary" autofocus>Cerrar</button></form>
+            </dialog>
+          </section>
+        </div>
+      </section>
     </section>
   </template>
 </body>
